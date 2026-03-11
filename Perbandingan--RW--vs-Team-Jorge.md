@@ -1,4 +1,4 @@
-# Perbandingan  RW vs Team Jorge
+## Tabel Perbandingan  RW vs Team Jorge
 
 | Aspek                          | RadioWatermelon (RW)                                                                 | Team Jorge (Tal Hanan / "Jorge")                                                                 |
 |-------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
@@ -20,5 +20,5 @@
 - Team Jorge: Investigasi The Guardian & Forbidden Stories (2023)  
 - RadioWatermelon: Analisis post & tuduhan internal komunitas pro-Palestina (2026)
 
-# [[Case Study : RW]]
+#  [Case Study : RW](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Case-Study:-RW)
  
