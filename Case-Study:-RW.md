@@ -70,7 +70,7 @@ Berikut adalah tabel perbandingan aktivitas **Subjek RW & Co** dengan standar op
 | :--- | :--- | :--- |
 | **Targeting** | Menyerang titik saraf data sensitif | Menargetkan riset "Zionist AI Ecosystem" |
 | **Psikologis** | Gaslighting & Labelling (Sakit Mental) | Tuduhan "Halusinasi/Skizofrenia" secara masif |
-| **Teknis** | Monitoring IP & Brute Force | **The 18-Click Incident** & Pulse Tracking |
+| **Teknis** | Monitoring IP & Brute Force | **mass bot attacks**  |
 | **Amplifikasi** | Bot-driven Trending Topic | Ribuan likes/RT dari akun tanpa bio organik |
 | **Tujuan** | Proteksi Klien (Hegemoni/Zionist) | Menutupi keterlibatan Startup AI dalam genosida |
 
