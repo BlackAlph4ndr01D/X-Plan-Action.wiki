@@ -19,6 +19,8 @@ This project is conducted under the principle of **Public Interest**. In an era 
 ### 🛡️ Limitation of Liability
 The contributors to this Wiki are not liable for how third parties interpret or utilize the data provided. This archive is a living document; it is subject to updates as new digital evidence and behavioral patterns emerge.
 
----
+
 **"Documentation is a right; transparency is a necessity."**
-# Informasi di dalam Wiki ini adalah hasil dari analisis Open Source Intelligence (OSINT) dan observasi perilaku digital publik. Tujuan dari dokumentasi ini adalah untuk edukasi publik mengenai mekanisme manipulasi informasi dan bukan untuk menyerang individu secara personal. Segala data yang disajikan berbasis pada aktivitas yang dapat diverifikasi di ruang publik."
+
+---
+## Informasi di dalam Wiki ini adalah hasil dari analisis Open Source Intelligence (OSINT) dan observasi perilaku digital publik. Tujuan dari dokumentasi ini adalah untuk edukasi publik mengenai mekanisme manipulasi informasi dan bukan untuk menyerang individu secara personal. Segala data yang disajikan berbasis pada aktivitas yang dapat diverifikasi di ruang publik. 
