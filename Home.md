@@ -1,4 +1,6 @@
   Welcome to the X-Plan-Action wiki!
+
+## Read this first 👉 [[DISCLAIMER]] 
  
 
 ## Welcome to the X-Plan-Action Knowledge Base 🇵🇸
