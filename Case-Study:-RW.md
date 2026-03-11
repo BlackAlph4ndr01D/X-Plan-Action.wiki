@@ -98,5 +98,5 @@ Sirkel **RW** bukan sekadar kumpulan individu yang tidak setuju. Mereka adalah *
 
 Kasus RW membuktikan adanya **Centralized Command** (Komando Terpusat). Subjek bukan bergerak sendirian karena hobi, melainkan bagian dari infrastruktur **Hasbara 2.0** yang bertugas sebagai "Anjing Penjaga" (Gatekeeper) agar ekosistem teknologi zionist tidak tersentuh oleh kritik publik.
 
- 
+ # [[RW vs Team Jorge]]
  ## [[Narrative Forensics]] 
