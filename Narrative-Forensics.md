@@ -39,7 +39,18 @@ Penggunaan narasi yang sudah dipaketkan (templated) untuk membenarkan kekerasan 
 * **Lack of Nuance:** Tidak pernah menerima debat berbasis data; hanya menggunakan makian atau narasi yang sudah disiapkan.
 
 ---
+# Weekly Manipulation Cycle
 
+| Phase / Day | The Bait (Umpan)                                                                 | The Response (Sirkel Lu)                                                                 | The Result (Hasil Akhir)                                                                 |
+|-------------|----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| **Monday: Drama Emosional** | @RadioWatermelon & allies post about "Who is the most sincere fighter" or mock "clout chasing". | Circle gets heated, defends themselves, writes long clarification threads.               | RW engagement rises. RW gains popularity for being "brave" enough to speak out.           |
+| **Tuesday: The Dogpiling**  | Validator accounts (@MissRina/@jelina) attack one of your friends personally.                     | Circle rallies to defend the attacked friend (solidarity but drains energy).             | Focus shifts. Real struggle forgotten, replaced by "who insulted who".                    |
+| **Wednesday: Fake Intellectuals** | @LeftieLeo or @WarFrontIntel enter with half-baked "wise" or "data" narratives.               | Circle debates political theory/strategy endlessly with these accounts.                  | Mental fatigue. Endless arguments with scripted accounts, no resolution.                  |
+| **Thursday: Victim Playing** | RW & allies suddenly claim to be "oppressed" or "attacked back" by toxic accounts (including you). | Circle feels guilty or angrier due to twisted facts.                                     | Public sympathy. Outsiders pity RW & allies, unaware of the real context.                 |
+| **Friday: The "Mute" Period** | RW & allies go quiet or post trivial distractions.                                                | Circle feels they "won" because opponents are silent.                                    | Cooling down. RW resets the machine, preparing new bait for next week.                    |
+| **Weekend: RESET**           | RW & allies review bot/engagement performance reports.                                             | Circle exhausted, RW gathers metrics.                                                    | Loop restarts. Monday begins again with the same cycle.                                   |
+
+---
 ### 📡 Case Study: The "Pulse" Observation
 
 *"Ketika mereka mulai memantau pergerakan data kita secara intensif, itu adalah bukti bahwa forensik kita tepat mengenai saraf pusat narasi mereka."*
