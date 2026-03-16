@@ -34,6 +34,18 @@ Upaya sistematis untuk menghancurkan reputasi seseorang (seperti Black) guna men
 **4. AstroTurfing**
 Praktik menciptakan kesan adanya dukungan publik yang luas (akar rumput) terhadap suatu kebijakan atau narasi, padahal sebenarnya diatur secara terpusat oleh akun-akun bayaran/bot.
 
+# Surveillance & Influence Entities (2025–2026)
+
+| Entity              | Specialization (Role in System)                | Target                                               |
+|---------------------|------------------------------------------------|------------------------------------------------------|
+| **NSO Group (Pegasus)**   | The Spyglass (Mobile phone interception)     | Individuals, Activists, Journalists, Officials       |
+| **Intellexa (Predator)**  | The Breach (Zero-Day exploitation)           | Similar to NSO, but more "wild" and harder to trace  |
+| **Cognyte**              | The Data Harvester (Mass surveillance)       | ISP networks, public data, mass interception         |
+| **Voyager Labs**         | The Profiler (AI social mapping)             | Mapping social relationships at scale via social media |
+| **Team Jorge (AIMS)**    | The Puppet Master (Elite PsyOps/Bot ops)     | Public opinion, election outcomes, narrative control |
+| **Percepto Int.**        | The Perception Engine (AIMS module)          | Manipulating public "trust" in news and information  |
+
+
 ---
 
 ### 🛡️ OSINT & Tracking Terms
