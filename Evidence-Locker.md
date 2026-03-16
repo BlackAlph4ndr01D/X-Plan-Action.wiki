@@ -49,3 +49,4 @@ Kumpulan bukti keterlibatan entitas teknologi dalam pengembangan sistem targetti
  
   
  
+<img src="https://github.com/user-attachments/assets/19713207-f30b-46ae-96c8-bbbe5d29ce5e" width="300">
