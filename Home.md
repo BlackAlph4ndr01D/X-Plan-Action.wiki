@@ -23,11 +23,12 @@ Di era di mana algoritma digunakan untuk menentukan siapa yang berhak hidup dan 
 
 Silakan akses navigasi di sidebar untuk mengeksplorasi modul-modul berikut:
 
-* **[Digital Colonialism]**: Bagaimana teknologi AI militer digunakan di tanah pendudukan.
-* **[Narrative Forensics]**: Bedah taktis terhadap pola sirkel manipulasi opini.
-* **[Evidence Locker]**: Kumpulan data publik (OSINT) sebagai bukti material.
-* **[Glossary]**: Memahami istilah teknis di balik mesin propaganda.
+* **[[Digital Colonialism]]**: Bagaimana teknologi AI militer digunakan di tanah pendudukan.
+* **[[Narrative Forensics]]**: Bedah taktis terhadap pola sirkel manipulasi opini.
+* **[[The Echo Loop]]**: Membongkar cara kerja 'echo chamber' secara sistematis..
+* **[[Glossary]]**: Memahami istilah teknis di balik mesin propaganda.
 
+ 
 ---
 
 ### 📡 Pesan Untuk Pengamat
