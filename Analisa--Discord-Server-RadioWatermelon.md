@@ -12,7 +12,7 @@ setelah cek semua sumber publik yang tersedia (situs resmi mereka, post X, Reddi
 - Klaim mereka: “We don’t collect documents or pry — we build trust through basic questions and a quick video call on a secure Discord server.”
 
 Ini **bukan** verifikasi biasa seperti Gaza Vetters (yang pakai chat sederhana + bukti foto). Ini **video call massal** yang terjadwal.
-
+---
 ### 2. Risiko Teknis & OpSec (Yang Paling Berbahaya)
 - **Platform Discord**: Milik Microsoft (AS). Semua data (chat, video call, voice, file) disimpan di server AS → patuh **CLOUD Act** dan subpoena. Israel/US bisa minta data kapan saja tanpa proses rumit.
 - **Video Call = Biometric Harvesting Langsung**:
@@ -25,7 +25,7 @@ Ini **bukan** verifikasi biasa seperti Gaza Vetters (yang pakai chat sederhana +
 - **“Do not delete” instruction** = Paksa data tetap hidup di platform. Kombinasi ini = **long-term profiling** tanpa perlu script tracking di web.
 
 Ini **bukan** OpSec standar gerakan Palestina berisiko tinggi. Gerakan asli biasanya pakai **Signal groups** atau WhatsApp encrypted kecil-kecilan, bukan video call massal di platform US.
-
+---
 ### 3. Behavioral Analysis & Pola Infiltration
 - **Trojan Horse Pattern** yang sangat jelas:
   - Umpan depan: Bantu donasi nyata + verifikasi “aman” → dapat kepercayaan.
@@ -36,7 +36,7 @@ Ini **bukan** OpSec standar gerakan Palestina berisiko tinggi. Gerakan asli bias
 ### Kesimpulan Teknis  
 Pola **“Bantu donasi nyata + Tarik ke Discord video call + Intimidasi kritikus”** ini **lebih mirip standar Operasi Intelijen / Infiltration** daripada gerakan kemanusiaan organik.
 
-Alasannya:
+## Alasannya:
 - OpSec-nya terlalu lemah untuk klaim “berisiko tinggi” (GoDaddy + Discord US = pintu masuk mudah).
 - Data harvesting via video call adalah metode paling efisien untuk kumpul biometric tanpa terlihat seperti spyware.
 - Klaster pembela yang agresif adalah **classic agent provocateur** untuk mencegah audit dan pecah belah.
@@ -72,5 +72,4 @@ Pola ini sesuai deskripsi “Controlled In-Fighting” yang lo sebut. Ini bisa j
 **Catatan untuk Wiki**  
 - Tabel ini berbasis fakta teknis & pola perilaku yang teramati (tidak ada asumsi liar).  
 
-# [[Peringatan Infiltrasi & OpSec]]   
----
+# [[Peringatan Infiltrasi & OpSec]]  
