@@ -20,4 +20,18 @@
 - **NEGATIVE** → berarti justru menunjukkan kelemahan nyata (relawan organik yang tidak paham teknologi).  
 - Tabel ini bisa dipakai sebagai **diagnostic tool** untuk memetakan pola reaksi lawan dalam diskursus digital.  
 
-  
+ ---
+ Ada beberapa kemungkinan reaksi lain yang bisa kamu masukkan ke tabel analisis:</p>
+<hr>
+<h2>📊 Tambahan Pertanyaan/Diagnosa Hasbara 2.0</h2>
+
+Reaksi Mereka | Diagnosa Hasbara 2.0
+-- | --
+Mengalihkan Topik | POSITIVE. Mereka sengaja geser diskusi ke isu lain (misalnya “antisemitisme”) agar inti pertanyaan hilang.
+Membanjiri dengan Data Palsu | POSITIVE. Teknik information overload — lempar banyak “fakta” setengah matang supaya orang bingung.
+Meminta Bukti Berulang | POSITIVE. Taktik stalling — memaksa lawan mengulang bukti, padahal mereka tidak berniat menerima.
+Diam Total (Silent Treatment) | POSITIVE. Mereka memilih tidak menjawab untuk menghindari ekspos lebih lanjut, sambil menunggu momentum baru.
+Mengaku “Netral” | NEGATIVE. Bisa jadi relawan organik yang benar‑benar bingung, bukan bagian dari mesin Hasbara.
+
+ 
+---
