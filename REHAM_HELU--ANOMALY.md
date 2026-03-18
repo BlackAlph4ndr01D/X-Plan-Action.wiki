@@ -11,3 +11,40 @@
 |             | Denial | Dismisses evidence of data harvesting, ignores infrastructure (GoDaddy/Discord). |
 |             | Infiltration | Transitions from "Verified Gaza Citizen" to active agent in geopolitical influence campaign. |
 | **STRATEGIC AUDIT (Question for Donors)** | "Is Your Solidarity Compromising Lives?" | If platform exposes users to US jurisdiction via GoDaddy hosting, is it help—or infiltration? Demand 100% encrypted, anonymous, offshore verification. NO LESS. |
+
+---
+ 
+ 
+**Target ID**  
+@Rehamhelu (afiliasi Radio Watermelon) – Verified External Asset
+
+**Kesimpulan Utama**  
+Akun ini berfungsi sebagai **Human Shield Front** untuk operasi pengumpulan data yang tidak aman. Kombinasi narasi + infrastruktur menunjukkan infiltrasi Hasbara 2.0 yang terkoordinasi.
+
+### Point Penting (Ringkasan Operasional)
+
+1. **Status Subjek**  
+   - Verified oleh Radio Watermelon  
+   - Lokasi diklaim: Gaza (belum terverifikasi secara independen via SIGINT)
+
+2. **Pola Perilaku Mencurigakan**  
+   - Beralih cepat dari persona “korban” ke “penyangkal keamanan” saat kerentanan teknis (GoDaddy/Discord) diekspos  
+   - Menggunakan narasi pertahanan tingkat lanjut (advanced narrative defense) → ciri khas Hasbara 2.0
+
+3. **Kerentanan Infrastruktur (The Leak)**  
+   - **Vulnerability A**: Hosting di GoDaddy → yurisdiksi AS → rentan penyitaan data oleh FISA/CLOUD Act  
+   - **Vulnerability B**: Verifikasi wajib via video call Discord → pengumpulan data biometrik langsung (wajah + suara resolusi tinggi) → input utama untuk sistem AI targeting (Lishka/Lavender)
+
+4. **Teknik PsyOp yang Teridentifikasi**  
+   - **Gaslighting**: Menuduh pengkritik “menyakiti Gaza” untuk menghentikan audit teknis  
+   - **Data Deflection**: Klaim “tidak menyimpan data” padahal beroperasi di server terpusat AS  
+   - **Shielding**: Memanfaatkan badge “Radio Watermelon Verified” untuk menetralkan skeptisisme komunitas
+
+5. **Kesimpulan Operasional**  
+   - Akun @Rehamhelu berperan sebagai **tameng manusia** (human shield) untuk operasi pengumpulan data yang rentan.  
+   - Sinergi antara pesan akun dan kerentanan infrastruktur menunjukkan adanya **infiltrasi Hasbara 2.0** yang terkoordinasi.  
+   - Tujuan strategis:  
+     • Kumpulkan data Gaza massal (biometrik)  
+     • Rusak kepercayaan donor  
+     • Pecah belah komunitas dari dalam
+ 
