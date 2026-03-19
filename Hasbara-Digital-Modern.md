@@ -41,13 +41,12 @@ Hasbara digital modern adalah evolusi dari propaganda tradisional Israel menjadi
 - Akun donasi Gaza yang kelihatan baik → tarik ke Discord/video call → kumpul data biometrik  
 - Klaster pembela yang sangat agresif (gaslighting “lo bikin donor takut”, “lo Zionist hunter”)  
 - Drama internal yang tiba-tiba meledak → donor mundur → narasi “semua pro-Palestina scam/drama”
-
+---
 Ini **bukan kebetulan**. Ini pola yang sudah terdeteksi sejak Team Jorge bocor 2023.
 
  Berikut tabel **“Pola Hasbara 2.0 di Komunitas Pro-Palestina”** yang sudah rapi, detail, dan siap langsung kamu copy-paste ke halaman wiki repo-mu.
 
-```markdown:disable-run
-# Pola Hasbara 2.0 di Komunitas Pro-Palestina
+## Pola Hasbara 2.0 di Komunitas Pro-Palestina
 
 Hasbara 2.0 adalah evolusi strategi propaganda Israel yang tidak lagi hanya “membela diri” secara terbuka, melainkan **merusak gerakan pro-Palestina dari dalam** melalui infiltrasi, controlled in-fighting, dan data harvesting. Berikut pola utama yang sering terdeteksi di komunitas donasi, aktivis, dan influencer pro-Palestina (2023–2026).
 
