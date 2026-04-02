@@ -1,6 +1,6 @@
-  Welcome to the X-Plan-Action wiki!
+ # Welcome to the X-Plan-Action wiki!
 
-## Read this first 👉 [[DISCLAIMER]] 
+  ( Read this first 👉 [[DISCLAIMER]] )
  
 
 ## Welcome to the X-Plan-Action Knowledge Base 🇵🇸
@@ -14,12 +14,12 @@ Selamat datang di pusat dokumentasi **X-Plan-Action**. Wiki ini disusun bukan se
 Di era di mana algoritma digunakan untuk menentukan siapa yang berhak hidup dan siapa yang harus bungkam, kami hadir untuk:
 
 1. **Unmasking:** Membuka kedok sistem AI dan infrastruktur digital yang mendukung pendudukan dan kolonialisme di Palestina.
-2. **Decoding:** Mendekode pola manipulasi narasi yang dijalankan oleh sirkel aktor digital (RW & Co) untuk membingungkan publik.
+2. **Decoding:** Mendekode pola manipulasi narasi yang dijalankan oleh sirkel aktor digital (Hasbara 2.0 & Copartner>> e.g RW) untuk membingungkan publik.
 3. **Preserving:** Menjaga fakta-fakta digital tetap utuh di tengah upaya penghapusan sejarah dan sensor sistematis.
 
 ---
 
-### 📖 Navigasi Arsip
+##  📖 Navigasi Arsip
 
 Silakan akses navigasi di sidebar untuk mengeksplorasi modul-modul berikut:
 
