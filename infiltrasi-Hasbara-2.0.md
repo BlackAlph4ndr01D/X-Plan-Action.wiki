@@ -43,6 +43,5 @@ Ini adalah bentuk infiltrasi paling licik: musuh tidak datang dari luar dengan b
 
 ---
 
-NexR **tabel pola deteksi infiltrasi** untuk wiki-mu (red flags OpSec, behavioral signs, dll.)?  
-Atau tambahkan contoh spesifik dari komunitas Indonesia/internasional?  
+Next  : tambahkan contoh spesifik dari komunitas Indonesia/internasional?  
  
