@@ -1,0 +1,1 @@
+ # wait yaaa,,,,,, jatah Grok nunggu 24 jam
