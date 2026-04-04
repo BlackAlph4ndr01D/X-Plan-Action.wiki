@@ -83,7 +83,7 @@ Ketika orang yang awalnya konsisten pro‑Palestina bisa berubah arah ketika isu
 Masalahnya :
 - Ketika seseorang lebih sibuk mencibir Syiah/Iran daripada mengangkat isu‑isu ini, ia **secara tidak sadar mengurangi ruang bagi narasi Palestina** dan justru memperkuat distraksi Hasbara 2.0.
 - Ironinya, ia merasa sedang membela Palestina, padahal yang terjadi adalah **melemahkan solidaritas lintas mazhab**.  
-- Alih-alih kasih ruang untuk Hasbara 2.0 sebagai bentuk "diam" kita, alangkah bijaknya jika   fokus lagi pada  [Isu Palestina untuk media sosial]() 
+- Alih-alih kasih ruang untuk Hasbara 2.0 sebagai bentuk "diam" kita, alangkah bijaknya jika   fokus lagi pada  [Isu Palestina untuk media sosial](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Isu-Palestina-untuk---media-sosial) 
 
 ---
 
