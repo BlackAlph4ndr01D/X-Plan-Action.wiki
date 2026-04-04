@@ -39,13 +39,6 @@ Di bawah modul ini, kita akan membedah entitas-entitas yang terlibat:
 
 ---
 
-### 📡 The Evidence
-
-*"Ketika teknologi digunakan untuk menjajah, maka audit dan dokumentasi adalah bentuk dekolonisasi."*
-
-[Lihat Evidence Archive untuk data entitas terkait →]
-
----
-
+ # [[HOME]]
   
  
