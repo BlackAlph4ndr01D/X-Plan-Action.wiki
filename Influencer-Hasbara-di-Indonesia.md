@@ -1,12 +1,10 @@
-**✅ Contoh Akun & Influencer Hasbara  di Indonesia**  
+**✅   Akun & Influencer Hasbara  di Indonesia**  
  
 
 Berikut adalah beberapa contoh akun/influencer yang sering dikaitkan dengan pola Hasbara 2.0 di Indonesia.  
-**Catatan penting**:  
-- Daftar ini **bukan tuduhan langsung**, melainkan **pola observasi** berdasarkan perilaku publik yang konsisten dengan taktik Hasbara 2.0 (narrative deflection, controlled in-fighting, rapid response, dan promosi narasi pro-Israel).  
-- Selalu lakukan verifikasi sendiri dan hindari tuduhan tanpa bukti kuat. Gunakan ini sebagai **alat analisis**, bukan untuk serangan personal.
+ 
 
-### Tabel Contoh Akun / Influencer dengan Pola Hasbara 2.0
+### Tabel   Akun / Influencer dengan Pola Hasbara 2.0
 
 | Nama Akun / Influencer              | Platform Utama       | Pola yang Sering Terlihat                                                                 |   Red Flags                                      | Tingkat Kecurigaan |
 |-------------------------------------|----------------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------------------|--------------------|
@@ -16,6 +14,13 @@ Berikut adalah beberapa contoh akun/influencer yang sering dikaitkan dengan pola
 | **Hadassah Indonesia**              | Instagram, Website   | Promosi “persahabatan Indonesia-Israel” melalui budaya & medis                            | Menggunakan isu kemanusiaan sebagai pintu masuk normalisasi        | Sedang-Tinggi |
 | **Beberapa akun “Aktivis Kristen Pro-Israel”** | X & Instagram       | Sering picu perdebatan di komunitas Muslim pro-Palestina, tuduhan “Hamas = ISIS”          | Pola controlled in-fighting yang jelas                             | Tinggi |
 | **Akun anonim / klaster pro-Israel** | X (Twitter)          | Muncul massal saat ada expose AI militer atau korban sipil Gaza, gunakan hashtag seragam  | Timing & koordinasi sangat mencurigakan                            | Tinggi |
+ 
+
+- Permadi Arya , yang lebih dikenal sebagai **Abu Janda**, (juga dikenal sebagai Heddy Setya Permadi di beberapa konteks) 
+- **Platform utama**: Instagram (@permadiaktivis2), X/Twitter, YouTube, dan sering muncul di televisi (program dialog seperti Rakyat Bersuara).
+- **Posisi publik**: Dikenal sebagai **aktivis pro-Israel** yang vokal, sering membela narasi Israel, mengkritik gerakan pro-Palestina, dan menekankan “fakta sejarah” yang mendukung posisi Israel.
+-   Dalam mapping Hasbara 2.0, ia masuk ke kategori **Influencer Pro-Israel Lokal** yang efektif karena gaya bicaranya yang blak-blakan dan sering muncul di media mainstream.
+
 
 ### Pola Umum yang Terlihat di Indonesia
 
@@ -23,12 +28,18 @@ Berikut adalah beberapa contoh akun/influencer yang sering dikaitkan dengan pola
 - **Deflection**: Saat dibahas Lavender/Gospel/Nimbus, langsung alihkan ke “Hamas pakai warga sipil sebagai tameng”.
 - **Infiltrasi Komunitas**: Akun yang pura-pura “netral” atau “pro-kemanusiaan” lalu memicu drama internal di grup pro-Palestina.
 - **Rapid Response**: Muncul berbondong-bondong dalam 1–2 jam setelah berita buruk bagi Israel muncul.
+- **Rapid Response**: Muncul sangat aktif dan emosional tepat saat ada expose tentang operasi militer Israel atau kegagalan sistem pertahanan (seperti Iron Dome).
+
 - **Penggunaan Bahasa Lokal**: Beberapa akun menggunakan bahasa Indonesia yang sangat natural untuk terlihat organik.
+- **Deflection & Gaslighting**: Saat dibahas isu AI militer Zionis, korban sipil Gaza, atau Lavender/Gospel, ia sering mengalihkan ke “Hamas yang salah”, “7 Oktober”, atau “Indonesia tidak berhutang pada Palestina”.
+- **Framing Emosional + Fakta Selektif**: Menggunakan gaya “saya berani bicara fakta pahit” sambil menyerang narasi pro-Palestina sebagai “halusinasi” atau “emosional”.
+- **Controlled In-Fighting**: Sering memicu perdebatan sengit dengan aktivis pro-Palestina di televisi dan medsos, sehingga energi komunitas terkuras ke drama internal.
+- **Economic & Religious Angle**: Kadang menyentuh isu investasi (seperti Ormat) atau framing “kemanusiaan” untuk normalisasi hubungan Indonesia-Israel.
+
 
     
  ## ✅ Tabel Red Flags Operasi Hasbara 2.0 di Indonesia**  
-**(Versi Lengkap dengan Contoh Pola Narasi)**
-
+ 
  
 | No | Kategori Red Flag                  | Tanda Bahaya Spesifik di Indonesia                                                                 | Contoh Pola Narasi yang Sering Dipakai                                                                 | Mengapa Mencurigakan?                                                                 | Level Risiko     |
 |----|------------------------------------|-----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|------------------|
@@ -55,8 +66,26 @@ Berikut beberapa **frasa narasi** yang sangat sering muncul di akun-akun dengan 
 - “Fokus bantu Gaza lewat donasi, jangan ribut soal politik.”
 - “Ormat bawa listrik ke desa-desa, kenapa kita boikot?”
 
-### Catatan Penting :   
+##  Catatan Penting :   
 - Semakin banyak red flags + pola narasi yang muncul secara bersamaan, semakin tinggi kemungkinan akun tersebut bagian dari operasi terkoordinasi.
 - Selalu dokumentasikan dengan screenshot timeline agar lebih kuat secara forensik.
 
+ ---
+
+
+
+ 
+
+###   Kasus Viral
+- Dalam program **Rakyat Bersuara** (2026), ia terlibat debat panas dengan Feri Amsari tentang “utang Indonesia ke Palestina”. Debat berujung ia diminta keluar oleh host Aiman Witjaksono karena suasana memanas. Video potongan debat ini viral dan digunakan untuk memperkuat narasi “fakta vs emosi”.
+- Ia sering menyatakan bahwa ia **bukan buzzer Israel** dan tidak pernah menerima uang dari pihak mana pun, melainkan “demi NKRI dan fakta sejarah”.
+- Aktivitasnya konsisten membela Israel sambil mengkritik keras gerakan solidaritas Palestina di Indonesia.
+
+ 
+
+**Saran Penempatan di Wiki**:
+Letakkan di bagian “Contoh Akun/Influencer Hasbara 2.0 di Indonesia” dengan label:
+> “Figur dengan pola narasi dan timing yang sering selaras dengan taktik Hasbara 2.0, meskipun ia menyangkal keterkaitan langsung dengan pihak Israel.”
+
+Next kasus viralnya atau susun bagian “Pola Narasi Abu Janda” secara detail?
  
