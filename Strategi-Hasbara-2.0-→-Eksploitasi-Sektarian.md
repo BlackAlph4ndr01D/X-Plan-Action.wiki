@@ -1,7 +1,8 @@
-**Hasbara 2.0 tidak secara langsung menciptakan perpecahan Sunni–Syiah, tetapi strategi digitalnya sering memanfaatkan ketegangan sektarian untuk melemahkan solidaritas umat Islam terhadap Palestina.
+**Hasbara 2.0 tidak secara langsung menciptakan perpecahan Sunni–Syiah, tetapi strategi digital  Hasbara 2.0 sering memanfaatkan dan  memperkuat ketegangan sektarian  sebagai strategi informasi untuk melemahkan sekaligus memecah solidaritas umat Islam terhadap Palestina, akibatnya , opini publik bergeser, dan narasi pro‑Israel mendapat ruang.** 
 
-** Dengan cara ini, konflik internal dijadikan alat distraksi agar dukungan terhadap isu pendudukan berkurang.  
+>  Dengan cara ini, konflik internal dijadikan alat distraksi agar dukungan terhadap isu pendudukan berkurang zionist israel.   
 
+ 
 ---
 
 ## 📊 Peran Hasbara 2.0 dalam Isu Sunni–Syiah
@@ -40,20 +41,18 @@
 - **Tujuan:** mengalihkan perhatian dari isu pendudukan dan korban sipil Palestina.  
 - **Dampak:** solidaritas umat Islam terhadap Palestina melemah, opini publik terpecah, dan narasi pro‑Israel mendapat ruang.  
  
-## 📌 Kesimpulan
-Hasbara 2.0 tidak menciptakan perpecahan Sunni–Syiah, tetapi **memanfaatkan dan memperkuat ketegangan yang sudah ada** sebagai strategi informasi. Dampaknya: solidaritas umat Islam terhadap Palestina bisa terpecah, opini publik bergeser, dan narasi pro‑Israel mendapat ruang.  
 
 Sources:   [Wikipedia](https://en.wikipedia.org/wiki/Hasbara)  [Academia.edu](https://www.academia.edu/25880578/Hasbara_2_0_Israels_Public_Diplomacy_in_the_Digital_Age)  
----
-## **Red flag strategi narasi Hasbara 2.0 ketika “nebeng” di isu Sunni–Syiah adalah tanda bahwa operasi informasi sedang memanfaatkan ketegangan internal umat Islam untuk melemahkan solidaritas terhadap Palestina.**  
+ 
+
+  ## 🚩 Red Flag Strategi Narasi
+
+
+**Red flag strategi narasi Hasbara 2.0 ketika “nebeng” di isu Sunni–Syiah adalah tanda bahwa operasi informasi sedang memanfaatkan ketegangan internal umat Islam untuk melemahkan solidaritas terhadap Palestina.**  
 
 - **Tujuan Hasbara 2.0:** bukan menciptakan perpecahan Sunni–Syiah, melainkan **nebeng** di ketegangan yang sudah ada.  
 - **Dampak:** solidaritas lintas mazhab terhadap Palestina melemah, opini publik terpecah, dan narasi pro‑Israel mendapat ruang.  
-
-
----
-
-## 🚩 Red Flag Strategi Narasi
+ 
 - **Framing sektarian sebagai isu utama**  
   Narasi konflik Sunni–Syiah ditonjolkan lebih besar daripada isu pendudukan Palestina.  
 - **Mengaitkan dukungan Palestina dengan mazhab tertentu**  
@@ -64,6 +63,8 @@ Sources:   [Wikipedia](https://en.wikipedia.org/wiki/Hasbara)  [Academia.edu](ht
   Fokus publik dialihkan ke rivalitas internal, sehingga isu korban sipil dan pendudukan hilang dari sorotan.  
 - **Tagar & trending yang memecah fokus**  
   Kampanye digital diarahkan untuk menonjolkan konflik internal Islam, menggeser dominasi tagar solidaritas Palestina.  
+
+ 
 
 ---
  
