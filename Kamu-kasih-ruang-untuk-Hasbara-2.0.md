@@ -62,3 +62,5 @@ Ketika orang yang awalnya konsisten pro‑Palestina bisa berubah arah ketika isu
 
 ## 📌 Inti
  Hasbara 2.0 memang dirancang untuk membuat batas antara solidaritas asli dan narasi nebeng jadi kabur. Kuncinya adalah **melihat fokus utama**: apakah ia masih konsisten membela hak rakyat Palestina, atau lebih sibuk mengadu mazhab.
+
+# [[Strategi Hasbara 2.0 → Eksploitasi Sektarian]]
