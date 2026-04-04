@@ -38,6 +38,5 @@ Karena Indonesia tidak punya hubungan diplomatik resmi, strategi ini lebih menga
 Ini adalah bentuk **perang epistemik** yang licik: bukan mengubah pikiran mayoritas, tapi cukup membuat narasi pro-Palestina terpecah, terdistraksi, dan kehilangan fokus dari isu inti seperti ekosistem AI militer (Lavender, Gospel, Nimbus, Robotics).
 
 ---
-
-next **tabel red flags Hasbara 2.0 di Indonesia** yang lebih spesifik?   
+## [[Influencer Hasbara di Indonesia]]   
  
