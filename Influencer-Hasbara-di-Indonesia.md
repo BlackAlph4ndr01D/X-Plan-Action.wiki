@@ -76,16 +76,15 @@ Berikut beberapa **frasa narasi** yang sangat sering muncul di akun-akun dengan 
 
  
 
-###   Kasus Viral
+###   Kasus Viral Permadi Arya
 - Dalam program **Rakyat Bersuara** (2026), ia terlibat debat panas dengan Feri Amsari tentang “utang Indonesia ke Palestina”. Debat berujung ia diminta keluar oleh host Aiman Witjaksono karena suasana memanas. Video potongan debat ini viral dan digunakan untuk memperkuat narasi “fakta vs emosi”.
 - Ia sering menyatakan bahwa ia **bukan buzzer Israel** dan tidak pernah menerima uang dari pihak mana pun, melainkan “demi NKRI dan fakta sejarah”.
 - Aktivitasnya konsisten membela Israel sambil mengkritik keras gerakan solidaritas Palestina di Indonesia.
+-  dengan pola narasi dan timing yang sering selaras dengan taktik Hasbara 2.0,   ia menyangkal keterkaitan langsung dengan pihak Israel. 
+
 
  
-
-**Saran Penempatan di Wiki**:
-Letakkan di bagian “Contoh Akun/Influencer Hasbara 2.0 di Indonesia” dengan label:
-> “Figur dengan pola narasi dan timing yang sering selaras dengan taktik Hasbara 2.0, meskipun ia menyangkal keterkaitan langsung dengan pihak Israel.”
-
+ 
+ 
 Next kasus viralnya atau susun bagian “Pola Narasi Abu Janda” secara detail?
  
