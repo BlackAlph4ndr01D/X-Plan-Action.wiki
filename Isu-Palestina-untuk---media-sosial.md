@@ -19,7 +19,7 @@ Tabel ini  untuk **memetakan konten**: setiap isu → bentuk narasi → dampak y
 
 ---
 contoh draft untuk konten isi Palestina 
----
+ 
 
 ## 📸 Carousel Konten: Isu Palestina
 
