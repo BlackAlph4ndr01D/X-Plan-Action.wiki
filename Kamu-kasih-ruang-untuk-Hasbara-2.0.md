@@ -63,4 +63,25 @@ Ketika orang yang awalnya konsisten pro‑Palestina bisa berubah arah ketika isu
 ## 📌 Inti
  Hasbara 2.0 memang dirancang untuk membuat batas antara solidaritas asli dan narasi nebeng jadi kabur. Kuncinya adalah **melihat fokus utama**: apakah ia masih konsisten membela hak rakyat Palestina, atau lebih sibuk mengadu mazhab.
 
+👉 Jadi, kuncinya adalah **mengembalikan fokus ke isu kemanusiaan Palestina**. Dengan begitu, energi solidaritas tidak tersedot ke rivalitas internal, melainkan benar‑benar memperkuat perjuangan rakyat Palestina.
+  
+
+
+>>  Orang yang awalnya tulus pro‑Palestina bisa tanpa sadar menggeser energinya ke arah yang justru memberi ruang bagi Hasbara 2.0. Padahal isu Palestina itu **sangat luas dan kaya** untuk diangkat:  
+
+---
+
+## 🌍 Isu Palestina yang Bisa Diangkat
+- **Hak dasar manusia:** kebebasan bergerak, akses pendidikan, kesehatan, dan pekerjaan.  
+- **Pendudukan & blokade:** Gaza yang terisolasi, Tepi Barat yang penuh pos pemeriksaan.  
+- **Korban sipil:** anak‑anak, perempuan, dan warga sipil yang jadi korban serangan.  
+- **Warisan budaya:** situs bersejarah, masjid, gereja, dan identitas Palestina yang terancam.  
+- **Solidaritas global:** dukungan lintas agama, lintas bangsa, lintas mazhab.  
+- **Ekonomi & lingkungan:** krisis air, tanah yang dirampas, dan dampak ekologis dari pendudukan.  
+
+ 
+Ketika seseorang lebih sibuk mencibir Syiah/Iran daripada mengangkat isu‑isu ini, ia **secara tidak sadar mengurangi ruang bagi narasi Palestina** dan justru memperkuat distraksi Hasbara 2.0. Ironinya, ia merasa sedang membela Palestina, padahal yang terjadi adalah **melemahkan solidaritas lintas mazhab**.  
+---
+
+
 # [[Strategi Hasbara 2.0 → Eksploitasi Sektarian]]
