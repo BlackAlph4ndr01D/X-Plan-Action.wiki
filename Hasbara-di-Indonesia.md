@@ -1,9 +1,11 @@
 **✅ Hasbara 2.0 di Indonesia**  
 **(Strategi Propaganda Digital Israel di Tanah Air – Pola, Aktor, dan Dampak)**
 
-Hasbara 2.0 adalah versi digital agresif dari propaganda Israel yang menggunakan **AI, bot farms, infiltrasi komunitas, deepfake, dan rapid response** untuk membentuk narasi, memecah belah gerakan pro-Palestina, dan melindungi operasi militer AI (Lavender, Gospel, dll.).
 
- 
+**Hasbara 2.0 di Indonesia bekerja lewat media sosial, bot, influencer, dan kampanye tagar untuk menggeser opini publik dari isu kemanusiaan Palestina ke narasi keamanan Israel. Aktivitas ini diarahkan agar solidaritas digital Indonesia melemah dan narasi pro‑Israel mendapat ruang.**
+
+---
+  
 ```
 Aktivitas
    ↓
@@ -17,8 +19,21 @@ Dampak
    ↓
 Opini publik bergeser → Solidaritas digital melemah → Narasi pro-Israel mendapat ruang
 ```
+👉 Dengan alur ini, terlihat jelas bagaimana Hasbara 2.0 beroperasi di Indonesia sebagai **operasi informasi digital** yang menargetkan opini publik.
 
-Di Indonesia — negara dengan populasi Muslim terbesar dan dukungan kuat terhadap Palestina — Hasbara 2.0 beroperasi secara **halus dan terstruktur**, karena tidak ada hubungan diplomatik resmi.
+
+## 📌 Inti
+- **Aktivitas:** media sosial, bot, influencer, distraksi narasi, kampanye tagar.  
+- **Tujuan:** menggeser narasi, mengurangi simpati Palestina, membingkai konflik sebagai perang melawan terorisme.  
+- **Dampak:** opini publik bergeser, solidaritas digital melemah, narasi pro‑Israel mendapat ruang.  
+
+
+
+ 
+---
+
+***Di Indonesia — negara dengan populasi Muslim terbesar dan dukungan kuat terhadap Palestina — Hasbara 2.0 beroperasi secara **halus dan terstruktur**, karena tidak ada hubungan diplomatik resmi. Hasbara 2.0 adalah versi digital agresif dari propaganda Israel yang menggunakan **AI, bot farms, infiltrasi komunitas, deepfake, dan rapid response** untuk membentuk narasi, memecah belah gerakan pro-Palestina, dan melindungi operasi militer AI (Lavender, Gospel, dll.)***
+
 
 ### Pola Operasi Hasbara 2.0 di Indonesia
 
@@ -47,11 +62,11 @@ Hasbara 2.0 di Indonesia bukan serangan frontal, melainkan **perang diam-diam** 
 - Infiltrasi komunitas
 
 Tujuannya: membuat dukungan Indonesia terhadap Palestina tetap emosional tapi **tidak efektif** dalam menekan mesin AI militer Zionis.
-
+---
 Karena Indonesia tidak punya hubungan diplomatik resmi, strategi ini lebih mengandalkan **aktor non-negara** (influencer, yayasan, perusahaan) dan **digital infiltration** untuk menghindari sorotan.
 
 Ini adalah bentuk **perang epistemik** yang licik: bukan mengubah pikiran mayoritas, tapi cukup membuat narasi pro-Palestina terpecah, terdistraksi, dan kehilangan fokus dari isu inti seperti ekosistem AI militer (Lavender, Gospel, Nimbus, Robotics).
-
+ 
 ---
 ## [[Influencer Hasbara di Indonesia]]   
  
