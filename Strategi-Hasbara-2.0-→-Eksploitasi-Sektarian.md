@@ -97,4 +97,4 @@ Sources:   [Wikipedia](https://en.wikipedia.org/wiki/Hasbara)  [Academia.edu](ht
  
 ---
  
-  
+ # apakah [[Kamu kasih ruang untuk Hasbara 2.0]] ?
