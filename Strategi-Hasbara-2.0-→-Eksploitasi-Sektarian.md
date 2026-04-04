@@ -1,6 +1,6 @@
-**Hasbara 2.0 tidak secara langsung menciptakan perpecahan Sunni–Syiah, tetapi strategi digital  Hasbara 2.0 sering memanfaatkan dan  memperkuat ketegangan sektarian  sebagai strategi informasi untuk melemahkan sekaligus memecah solidaritas umat Islam terhadap Palestina, akibatnya , opini publik bergeser, dan narasi pro‑Israel mendapat ruang.** 
+**Hasbara 2.0 tidak secara langsung menciptakan perpecahan Sunni–Syiah, tetapi strategi digital  Hasbara 2.0 sering memanfaatkan dan  memperkuat ketegangan sektarian  sebagai strategi informasi untuk melemahkan sekaligus memecah solidaritas umat Islam terhadap Palestina. Akibatnya , opini publik bergeser, dan narasi pro‑Israel mendapat ruang.** 
 
->  Dengan cara ini, konflik internal dijadikan alat distraksi agar dukungan terhadap isu pendudukan berkurang zionist israel.   
+>  Dengan cara ini, konflik internal dijadikan alat distraksi agar dukungan terhadap isu pendudukan zionist israel (kejahatan perang) yang dilakukan, yaitu Gaza Genosida dan Pencaplokan wilayah Tepi Barat, menjadi berkurang .   
 
  
 ---
