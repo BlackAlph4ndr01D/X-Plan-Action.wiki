@@ -3,6 +3,21 @@
 
 Hasbara 2.0 adalah versi digital agresif dari propaganda Israel yang menggunakan **AI, bot farms, infiltrasi komunitas, deepfake, dan rapid response** untuk membentuk narasi, memecah belah gerakan pro-Palestina, dan melindungi operasi militer AI (Lavender, Gospel, dll.).
 
+ 
+```
+Aktivitas
+   ↓
+Media sosial, Bot & akun anonim, Influencer & diaspora, Distraksi narasi, Kampanye tagar
+   ↓
+Tujuan
+   ↓
+Menggeser narasi → Mengurangi simpati Palestina → Membingkai konflik sebagai perang melawan terorisme
+   ↓
+Dampak
+   ↓
+Opini publik bergeser → Solidaritas digital melemah → Narasi pro-Israel mendapat ruang
+```
+
 Di Indonesia — negara dengan populasi Muslim terbesar dan dukungan kuat terhadap Palestina — Hasbara 2.0 beroperasi secara **halus dan terstruktur**, karena tidak ada hubungan diplomatik resmi.
 
 ### Pola Operasi Hasbara 2.0 di Indonesia
