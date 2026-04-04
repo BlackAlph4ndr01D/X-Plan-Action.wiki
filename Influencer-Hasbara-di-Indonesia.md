@@ -38,7 +38,7 @@ Berikut adalah beberapa contoh akun/influencer yang sering dikaitkan dengan pola
 
 
     
- ## ✅ Tabel Red Flags Operasi Hasbara 2.0 di Indonesia**  
+ ## ✅ Tabel Red Flags Operasi Hasbara 2.0 di Indonesia  
  
  
 | No | Kategori Red Flag                  | Tanda Bahaya Spesifik di Indonesia                                                                 | Contoh Pola Narasi yang Sering Dipakai                                                                 | Mengapa Mencurigakan?                                                                 | Level Risiko     |
