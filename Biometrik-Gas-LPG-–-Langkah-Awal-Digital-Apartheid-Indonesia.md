@@ -37,4 +37,5 @@ Kalau proposal ini lolos tanpa pengawasan ketat dan transparansi, Indonesia berp
 Kamu benar untuk khawatir.  
 Ini bukan lagi soal “beli gas lebih mudah”, tapi soal **membangun database biometrik nasional** yang sangat kuat dan berbahaya.
 
- 
+ baca lengkapnya di : 
+# [Biometrik Gas LPG](https://github.com/BlackAlph4ndr01D/Digital-apartheid-indonesia/wiki/Biometrik-Gas-LPG-%E2%80%93-Langkah-Awal-Digital-Apartheid-Indonesia)
