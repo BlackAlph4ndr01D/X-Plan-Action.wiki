@@ -1,10 +1,9 @@
-**✅ Wiki-Ready Halaman**
+ 
 
-**Judul Halaman:**  
-**Contoh Psyops Bantuan Lain (Trojan Horse Aid Variants)**
+ ## **Contoh Psyops Bantuan Lain (Trojan Horse Aid Variants)**
 
 **Kategori:** Psyops & Data Harvesting | Digital Resistance Awareness
-
+---
 ### Pendahuluan
 
 Trojan Horse Aid bukan hanya terjadi di RadioWatermelon.  
