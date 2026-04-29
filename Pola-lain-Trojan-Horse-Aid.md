@@ -1,10 +1,8 @@
-**✅ Update Halaman Wiki – Versi Lengkap**
-
-**Judul Halaman:**  
+ 
 **Contoh Psyops Bantuan Lain (Trojan Horse Aid Variants)**
 
 **Kategori:** Psyops & Data Harvesting | Digital Resistance Awareness
-
+---
 ### Pendahuluan
 
 Trojan Horse Aid bukan hanya terjadi di satu organisasi. Berbagai pola serupa muncul dengan cara yang hampir sama: menggunakan empati dan keputusasaan warga Gaza untuk mengumpulkan data biometrik dan lokasi.
