@@ -51,5 +51,5 @@ Bantuan yang benar tidak perlu mengorbankan privasi dan keselamatan penerima.
 ---
 
  
- ### [[contoh spesifik akun atau pola lain]] ?  
+ ### [[Pola lain Trojan Horse Aid]] ?  
  
