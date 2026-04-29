@@ -1,7 +1,4 @@
-**✅ Wiki-Ready Halaman**
-
-**Judul Halaman:**  
-**Red Flags Trojan Horse Aid**
+ 
 
 **Kategori:** Psyops & Data Harvesting | Digital Resistance Awareness
 
