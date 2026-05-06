@@ -98,3 +98,24 @@ Setiap aktivitas Trojan Horse Aid harus di-audit melalui 5 lensa spesifik:
 "Bantuan yang memaksa video call di bawah genosida bukan solidaritas,
 melainkan operasi intelijen yang menjadikan pejuang sebagai target data.
 Setiap video 8 detik adalah peluru yang menembak lokasi perlawanan."
+
+---
+
+
+
+### Berdasarkan analisis forensik ini, Radiowatermelon menunjukkan pola operasi yang sangat berbahaya bagi pejuang perlawanan di Gaza. Infrastruktur yang digunakan (GoDaddy, Discord verification) dan metode operasi (video call mandatory) secara spesifif dirancang untuk mengumpulkan data intelijen yang dapat digunakan dalam operasi militer Israel.
+
+>> Kondisi internet di Gaza yang memang buruk justru menjadi alasan kuat bagi mereka untuk memaksa format video - karena di situ mereka bisa mendapatkan data biometrik dan lokasi yang sangat berharga bagi sistem AI target militer Israel.
+ ---
+
+Citations:
+[1] https://lucidtruthtechnologies.com/the-trojan-horse-defense/
+[2] https://www.trojanhorsesecurity.com/digital-forensics
+[3] https://www.sciencedirect.com/science/article/abs/pii/S1742287605000125
+[4] https://www.newagebd.net/article/228365/israels-trojan-horse
+[5] https://www.blackagendareport.com/israels-trojan-horse
+[6] https://faculty.lsu.edu/mysteryproject/files/digital_investigation_and_the_trojan_defense_article_pdf.pdf
+[7] https://www.tehrantimes.com/news/499655/US-backed-Trojan-Horse
+[8] https://www.sciencedirect.com/science/article/pii/S2666281725001635
+[9] https://brainly.com/question/51484998
+[10] https://cybercentaurs.com/topics/what-is-a-trojan-horse/
