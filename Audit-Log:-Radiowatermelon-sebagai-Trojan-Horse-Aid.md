@@ -1,0 +1,1 @@
+waittt...lagi pada nge-lag nih
