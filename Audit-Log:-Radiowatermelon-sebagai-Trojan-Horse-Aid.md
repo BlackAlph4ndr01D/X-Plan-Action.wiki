@@ -107,7 +107,8 @@ Setiap video 8 detik adalah peluru yang menembak lokasi perlawanan."
 
 >> Kondisi internet di Gaza yang memang buruk justru menjadi alasan kuat bagi mereka untuk memaksa format video - karena di situ mereka bisa mendapatkan data biometrik dan lokasi yang sangat berharga bagi sistem AI target militer Israel.
  ---
-
+# [[Panduan audit publik  Trojan Horse Aid]]
+---
 Citations:
 [1] https://lucidtruthtechnologies.com/the-trojan-horse-defense/
 [2] https://www.trojanhorsesecurity.com/digital-forensics
