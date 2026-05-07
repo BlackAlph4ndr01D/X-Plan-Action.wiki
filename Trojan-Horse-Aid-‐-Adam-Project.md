@@ -1,16 +1,16 @@
  ## 🔍  **Trojan Horse Aid**: "Adam" Project  “Masuk dengan wajah bantuan, keluar sebagai Ancaman   intelijen Israel.”  
  
 ### **Identitas Ancaman**
-   
+---   
 
 **Adam Project adalah skema infiltrasi yang menyamar sebagai “bantuan donasi” untuk Gaza, namun dioperasikan oleh mantan perwira Unit 8200 Israel.** 
 
-- Tujuannya bukan sekadar distribusi dana, melainkan operasi pengumpulan intelijen dengan membangun jaringan kontak, mengumpulkan data pribadi. 
+- Tujuannya bukan sekadar distribusi dana, melainkan operasi intelijen pengumpulan data pribadi   dengan membangun jaringan kontak. 
 - Untuk menargetkan warga Gaza dan memperkuat pengawasan digital terhadap warga Gaza.  
 Berikut rincian teknisnya:
 ---
 
-#### **1. Pelaku Operasi**
+#### ** Pelaku Operasi**
 - **Latar Belakang**: "Former" Israeli Unit 8200 officer
 - **Spesialisasi**: Pengembangan AI targetting, surveillance massal, dan cyber warfare
 
@@ -26,10 +26,10 @@ Berikut rincian teknisnya:
 
  
  
-- Adam Project  muncul sebagai “platform donasi” dan wajah “humanitarian aid ” tapi sebenarnya **alat infiltrasi** **front-end** untuk melanjutkan pengumpulan data.
+"Adam Project"  muncul sebagai “platform donasi” dan wajah “humanitarian aid ” tapi sebenarnya **alat infiltrasi** **front-end** untuk melanjutkan pengumpulan data.
  
 ---
-#### **2. Modus Operandi**
+#### ** Modus Operandi**
 - **Platform Claims (Topeng bantuan)**: mengaku membantu warga Gaza " menerima donasi untuk Gaza"
 - **Kredibilitas Palsu**: Mengklaim sebagai platform "verified" dan "trusted"
  - **Syarat Utama**: **Penerima bantuan Wajib melalui verification process** sebelum donasi dibagikan
@@ -41,15 +41,11 @@ Berikut rincian teknisnya:
 - **Memanfaatkan Kecemasan**: Situasi genosida membuat warga Gaza mencari bantuan apa saja
 - **Urgensi Dibuat-buat**: Menyebarkan informasi palsu tentang kelangkaan bantuan
  - **Network Disruption and Distraction**: Memecah koordinasi jaringan perlawanan, dengan Menyebarkan ketakutan dan kecurigaan di komunitas, sehingga sibuk verifikasi, bukan fokus pada solidaritas nyata.  
-
-  
-  
  
 ---
- 
- #### **⚠️ Risiko Data Biometrik dan Bahaya Spesifik bagi Warga Gaza**
-- **Verification Process** biasanya meminta:
-  - Identitas lengkap (nama, alamat, keluarga)
+   #### **⚠️ Risiko Data Biometrik dan Bahaya Spesifik bagi Warga Gaza** **Verification Process** biasanya meminta:
+
+   - Identitas lengkap (nama, alamat, keluarga)
   - Bukti lokasi (foto/dokumen rumah)
   - Data kontak (nomor telepon, media sosial)
   - Informasi keuangan dan kebutuhan spesifik
@@ -99,13 +95,10 @@ Ini bukanlah operasi baru - pola serupa telah terjadi:
 **"Adam Project → Trojan Horse Aid berbasis **verifikasi data** : 
 - Menjadi "peluru" yang menembak lokasi dan identitas pejuang Palestina, yang   bisa di-target oleh sistem AI militer Israel seperti Gospel dan Lavender.
 - itu adalah operasi intelijen Israel yang menggunakan kebutuhan mendesak warga Gaza sebagai umpan untuk mengumpulkan data yang bisa digunakan dalam genosida.**
-
-
-  
-👉   **Narasi bantuan** jadi alat legitimasi, menutup kritik. Wajah berbeda, tapi pola sama: **bantuan dijadikan pintu masuk kontrol**. 
+ 👉   **Narasi bantuan** jadi alat legitimasi, menutup kritik. Wajah berbeda, tapi pola sama: **bantuan dijadikan pintu masuk kontrol**. 
 
 ---
-#### **🔌 Koneksi Global**
+#### **🔌 Koneksi Global 8200**
 - **1,400+ alumni** Unit 8200 bekerja di perusahaan AS besar
 - **Microsoft**: 250 alumni Unit 8200
 - **Palo Alto Networks, Google, Meta, Apple**: Semua memiliki alumni Unit 8200
