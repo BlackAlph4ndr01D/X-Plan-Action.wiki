@@ -1,14 +1,14 @@
 
-##  🔍 Siapa di Balik Adam Project?
+ #  🔍 Siapa di Balik Adam Project?
  
- **Nama Proyek** : Project Adam  (juga disebut Initiative Adam atau The Adam Project)  
+## **Nama Proyek** : Project Adam  (juga disebut Initiative Adam atau The Adam Project)  
 
 ### Pendiri     Project Adam : ADAM BISMUT
 - Status :  CEO dari Project Adam
 - Background: Mantan perwira di unit tempur elit IDF, tapi yang paling krusial adalah koneksinya dengan ekosistem teknologi militer Israel.   
 - Latar belakang : koneksi intelijen atau militer dari Unit 8200.
  
- - Modus Operandi: Dia menjual narasi "teknologi untuk kemanusiaan". Project Adam ini menggunakan AI untuk memverifikasi warga Gaza yang butuh bantuan. Tapi seperti yang kita bahas: verifikasi = profiling.
+ - Modus Operandi: Dia menjual narasi "teknologi untuk kemanusiaan". Project Adam ini menggunakan AI untuk memverifikasi warga Gaza yang butuh bantuan. Verifikasi = profiling.
 
 >> The Trap: Adam Bismut memposisikan dirinya sebagai "penyelamat" lewat platformnya, padahal di belakangnya ada infrastruktur pengumpulan data massal yang polanya sama persis dengan metode Unit 8200 dalam memetakan target.
 
@@ -22,7 +22,7 @@ Status: Dia bukan pendiri, tapi dia adalah    pendukung narasi.
  
 - **Latar Belakang Militer**: Shaiel Ben-Ephraim memiliki latar belakang sebagai **mantan   IDF - Unit 8200**. 
  
-   Proyek Adam diluncurkan dengan klaim "verifikasi donasi Gaza" untuk membantu anak yatim dan keluarga, tapi langsung mendapat tuduhan sebagai **Trojan Horse Aid**.
+   Proyek Adam adalah  **Trojan Horse Aid** diluncurkan dengan klaim "verifikasi donasi Gaza" untuk membantu anak yatim dan keluarga .
 
  
   
