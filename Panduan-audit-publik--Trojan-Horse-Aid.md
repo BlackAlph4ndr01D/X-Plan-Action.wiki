@@ -1,6 +1,6 @@
 **✅ Audit Forensik: Audit Log Radiowatermelon**
 
-**# 📑 AUDIT LOG FORENSIK: RADIOWATERMELON sebagai Trojan Horse Aid**  
+ # 📑 AUDIT LOG FORENSIK: RADIOWATERMELON sebagai Trojan Horse Aid 
 **Panduan Red Flag untuk Pembaca yang Ingin Cross-Check Sendiri**
 
 **Tujuan Audit:** Memberikan kerangka analisis objektif dan forensik agar siapa pun dapat menilai sendiri apakah suatu gerakan bantuan bersifat murni solidaritas atau memiliki elemen **Trojan Horse Aid** (bantuan yang menyembunyikan agenda pengumpulan data / kontrol narasi).
@@ -111,7 +111,7 @@ Radiowatermelon menunjukkan pola **Trojan Horse Aid** yang klasik:
 - **Membungkam**: Menggunakan narasi emosional + ayat suci untuk menutup pertanyaan kritis.
 
 Efek akhirnya:  
-**Predator (auditor/kritikus) menjadi sasaran emosional**, sementara **korban Gaza dijadikan bahan baku konten** tanpa perlindungan privasi yang memadai.
+**Ketika (auditor/kritikus) menjadi sasaran emosional**, sementara **korban Gaza dijadikan bahan baku konten** tanpa perlindungan privasi yang memadai.
 
 ---
 
