@@ -1,12 +1,15 @@
- Adam Project    mengalami **backlash keras** dan risiko kegagalan reputasi yang cukup tinggi.
+ **Adam Project    mengalami **backlash keras** dan risiko kegagalan reputasi yang cukup tinggi.**
 
-Proyek ini    akan **mati perlahan** atau beroperasi dengan skala sangat kecil karena kehilangan kepercayaan komunitas. Bukan karena AI-nya memberontak, tapi karena **manusia di baliknya** terlalu mudah terbongkar.
+### Proyek ini    akan **mati perlahan** atau beroperasi dengan skala sangat kecil karena kehilangan kepercayaan komunitas. Bukan karena AI-nya memberontak, tapi karena **manusia di baliknya** terlalu mudah terbongkar.
+
+Narasi “humanitarian” gagal menutupi DNA intelijen
 ---
 
 ### Analisis Situasi Adam Project
 
 1. **Latar Belakang Proyek**  
    Adam Project diluncurkan oleh **Shaiel Ben-Ephraim** (mantan tentara IDF, analis geopolitik Israel). Tujuannya adalah "verifikasi donasi Gaza" dengan syarat video bukti wajah untuk memastikan dana sampai ke penerima.
+
 
 2. **Status Saat Ini**  
    - Proyek ini masih berjalan dan mengklaim sudah mengumpulkan dana (sekitar $10.000+ di awal).
