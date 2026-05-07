@@ -4,13 +4,17 @@
 ## **Nama Proyek** : Project Adam  (juga disebut Initiative Adam atau The Adam Project)  
 
 ### Pendiri     Project Adam : ADAM BISMUT
+- **Nama**: Adam Bismut (35 tahun, dari Karnei Shomron).  
 - Status :  CEO dari Project Adam
-- Background: Mantan perwira di unit tempur elit IDF, tapi yang paling krusial adalah koneksinya dengan ekosistem teknologi militer Israel.   
-- Latar belakang : koneksi intelijen atau militer dari Unit 8200.
- 
+- **Latar belakang militer**: Advanced Master Sergeant (di unit tempur elit IDF  ), ikut operasi di Gaza, tewas 22 Januari 2024 ketika gedung runtuh akibat serangan RPG.   [CTech](https://www.calcalistech.com/ctechnews/article/b1dghlpya)  
+- **Karier sipil**: Pendiri dan CEO **SightBit** (2018). Startup ini mengembangkan sistem **AI computer vision** tapi yang paling krusial adalah koneksinya dengan ekosistem intelijen teknologi militer Israel dari Unit 8200.   
+ - **Ekosistem**: SightBit beroperasi di Negev, bagian dari inkubator InNegev dan Tech7. Startup ini sempat menggalang pendanaan seed $1 juta (total $2 juta).    
  - Modus Operandi: Dia menjual narasi "teknologi untuk kemanusiaan". Project Adam ini menggunakan AI untuk memverifikasi warga Gaza yang butuh bantuan. Verifikasi = profiling.
 
->> The Trap: Adam Bismut memposisikan dirinya sebagai "penyelamat" lewat platformnya, padahal di belakangnya ada infrastruktur pengumpulan data massal yang polanya sama persis dengan metode Unit 8200 dalam memetakan target.
+**Adam Bismut (kadang ditulis Bismuth)    muncul pada proyek “Adam Project”   sebagai Trojan Horse Aid karena pola verifikasi data dan latar belakang militernya.**    
+  
+ 
+ >> The Trap: Adam Bismut memposisikan dirinya sebagai "penyelamat" lewat platformnya, padahal di belakangnya ada infrastruktur pengumpulan data massal yang polanya sama persis dengan metode Unit 8200 dalam memetakan target.
 
 ### The Noise Generator: SHAIEL BEN-EPHRAIM    (@academic_la / shaielben)
 
