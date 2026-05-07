@@ -2,17 +2,29 @@
 ##  🔍 Siapa di Balik Adam Project?
  
  **Nama Proyek** : Project Adam  (juga disebut Initiative Adam atau The Adam Project)  
-**Pendiri Utama:** Shaiel Ben-Ephraim (@academic_la / shaielben)
 
+### Pendiri     Project Adam : ADAM BISMUT
+- Status :  CEO dari Project Adam
+- Background: Mantan perwira di unit tempur elit IDF, tapi yang paling krusial adalah koneksinya dengan ekosistem teknologi militer Israel.   
+- Latar belakang : koneksi intelijen atau militer dari Unit 8200.
+ 
+ - Modus Operandi: Dia menjual narasi "teknologi untuk kemanusiaan". Project Adam ini menggunakan AI untuk memverifikasi warga Gaza yang butuh bantuan. Tapi seperti yang kita bahas: verifikasi = profiling.
+
+>> The Trap: Adam Bismut memposisikan dirinya sebagai "penyelamat" lewat platformnya, padahal di belakangnya ada infrastruktur pengumpulan data massal yang polanya sama persis dengan metode Unit 8200 dalam memetakan target.
+
+### The Noise Generator: SHAIEL BEN-EPHRAIM  Shaiel Ben-Ephraim (@academic_la / shaielben)
+
+Status: Dia bukan pendiri, tapi dia adalah    pendukung narasi.
+
+- Background: Shaiel adalah seorang analis dan komentator yang sangat aktif di media sosial (khususnya X/Twitter). Dia sering mempromosikan inisiatif Israel dengan cara yang terlihat "moderat" atau "analitis" untuk menarik simpati penonton Barat.
+
+- Fungsi: Dia berfungsi sebagai jembatan informasi. Kalau Adam Bismut yang bikin "senjatanya" (platform Adam), Shaiel yang bertugas meyakinkan dunia kalau senjata itu adalah "alat bantu".
+ 
 - **Latar Belakang Militer**: Shaiel Ben-Ephraim memiliki latar belakang sebagai **mantan   IDF - Unit 8200**. 
  
-- **Aktivitas Saat Ini**: Ia adalah seorang akademisi/analis Israel yang aktif mempromosikan narasi pro-Israel di media sosial. 
-- Proyek Adam diluncurkan dengan klaim "verifikasi donasi Gaza" untuk membantu anak yatim dan keluarga, tapi langsung mendapat tuduhan sebagai **Trojan Horse Aid**.
+   Proyek Adam diluncurkan dengan klaim "verifikasi donasi Gaza" untuk membantu anak yatim dan keluarga, tapi langsung mendapat tuduhan sebagai **Trojan Horse Aid**.
 
->> dalam beberapa laporan juga disebutkan bahwa :
-
-**Pendiri / Figur Utama "Adam Project"** adalah : 
-### Adam Bismut.  Ia adalah mantan   IDF   dengan latar belakang koneksi intelijen atau militer dari Unit 8200.
+ 
   
 ---
 ## 📌 Fungsi & Tujuan Adam Project 
