@@ -12,7 +12,7 @@
 
 >> The Trap: Adam Bismut memposisikan dirinya sebagai "penyelamat" lewat platformnya, padahal di belakangnya ada infrastruktur pengumpulan data massal yang polanya sama persis dengan metode Unit 8200 dalam memetakan target.
 
-### The Noise Generator: SHAIEL BEN-EPHRAIM  Shaiel Ben-Ephraim (@academic_la / shaielben)
+### The Noise Generator: SHAIEL BEN-EPHRAIM    (@academic_la / shaielben)
 
 Status: Dia bukan pendiri, tapi dia adalah    pendukung narasi.
 
