@@ -109,7 +109,7 @@ Ini bukanlah operasi baru - pola serupa telah terjadi:
 - **Mass Surveillance**: Menyimpan jutaan panggilan telepon Palestina di Microsoft Azure
 - **AI Development**: Membuat ChatGPT-like tool dari data surveillance Palestina
 
-
+## [[Peringatan "Adam Project"]]
  ---
 Citations:
 [1] https://greydynamics.com/unit-8200-israels-information-warfare-unit/
