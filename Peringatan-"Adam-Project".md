@@ -301,3 +301,5 @@ Sincerely,
 **SEBAR INI SEKARANG! Setiap detik penundaan berarti risiko lebih banyak data intelijen terkumpul yang bisa digunakan Israel untuk menarget warga Gaza.**
 
 "Informasi adalah senjata. Dengan menyebar peringatan ini, kita menggunakan informasi untuk melindungi nyawa, bukan untuk menghancurkannya."
+
+## [[Trojan Horse Aid ‐ Adam Project]]
