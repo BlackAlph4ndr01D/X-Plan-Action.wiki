@@ -63,6 +63,8 @@ Status: Dia bukan pendiri, tapi dia adalah    pendukung narasi.
 - 💸 **Finance Ops** → tim dana, mengatur cashflow, sponsorship, dan distribusi.  
 - 🕵️ **Field Liaison** → kontak lokal di Gaza, dipakai sebagai “wajah penerima” untuk legitimasi.  
 
+Lokasi Operasi: Fisik ada di Herzliya Pituach (Silicon Valley-nya Israel) atau Cyber Spark di Beersheba, tapi server mereka menggunakan cloud luar negeri (AWS/Google) untuk menyamarkan jejak asal Israel.
+
 ---
 
 ### 3. **Dana Operasional**
