@@ -1,3 +1,20 @@
+
+##  🔍 Siapa di Balik Adam Project?
+ 
+ **Nama Proyek** : Project Adam  (juga disebut Initiative Adam atau The Adam Project)  
+**Pendiri Utama:** Shaiel Ben-Ephraim (@academic_la / shaielben)
+
+- **Latar Belakang Militer**: Shaiel Ben-Ephraim memiliki latar belakang sebagai **mantan   IDF - Unit 8200**. 
+ 
+- **Aktivitas Saat Ini**: Ia adalah seorang akademisi/analis Israel yang aktif mempromosikan narasi pro-Israel di media sosial. 
+- Proyek Adam diluncurkan dengan klaim "verifikasi donasi Gaza" untuk membantu anak yatim dan keluarga, tapi langsung mendapat tuduhan sebagai **Trojan Horse Aid**.
+
+>> dalam beberapa laporan juga disebutkan bahwa :
+
+**Pendiri / Figur Utama "Adam Project"** adalah : 
+### Adam Bismut.  Ia adalah mantan   IDF   dengan latar belakang koneksi intelijen atau militer dari Unit 8200.
+  
+---
 ## 📌 Fungsi & Tujuan Adam Project 
 - **Unit 8200** → fokus pada SIGINT (signals intelligence), penyadapan komunikasi, dan analisis data.  
 - **Adam Project** → menyamar sebagai platform donasi, tapi:  
@@ -55,8 +72,7 @@
 
  ---
 
-#  🔍 Siapa di Balik Adam Project?
-- **Mantan perwira Unit 8200** → meski identitas spesifik operator Adam Project belum dipublikasikan secara resmi, pola umum alumni 8200 jelas: mereka sering mendirikan proyek “humanitarian” atau “tech startup” yang berfungsi sebagai kanal data.  
+ pola umum alumni 8200 jelas: mereka sering mendirikan proyek “humanitarian” atau “tech startup” yang berfungsi sebagai kanal data.  
 - **Nama‑nama relevan dari alumni 8200** (berdasarkan catatan publik):  
   - **Ariel Parnes** → kolonel 8200, kemudian co‑founder perusahaan keamanan siber, advisor NGO tech Israel/Eropa.  
   - **Nadav Zafrir** → mantan komandan 8200, co‑founder Team8 (venture capital + cyber intelligence), Tel Aviv, global network; sering framing “social impact”  
@@ -68,8 +84,7 @@
   - **Isaac Herzog** → pernah terkait sebagai pejabat (Koneksi politik dengan 8200), kini kepala Jewish Agency, sering framing humanitarian outreach.  [LittleSis](https://littlesis.org/org/161993-8200_Unit?relationships=staff)  
  
    
-> Catatan: nama‑nama ini adalah contoh profil alumni 8200 yang mendirikan proyek atau perusahaan setelah keluar dinas. Adam Project sendiri disebut dijalankan oleh “mantan perwira 8200,” tapi identitas spesifiknya belum diverifikasi publik.  
-
+> Catatan: nama‑nama ini adalah contoh profil alumni 8200 yang mendirikan proyek atau perusahaan setelah keluar dinas.  
 ---
 
 ## ⚠️ Red Flag
