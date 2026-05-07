@@ -6,11 +6,10 @@
 **Adam Project adalah skema infiltrasi yang menyamar sebagai “bantuan donasi” untuk Gaza, namun dioperasikan oleh mantan perwira Unit 8200 Israel.** 
 
 - Tujuannya bukan sekadar distribusi dana, melainkan operasi intelijen pengumpulan data pribadi   dengan membangun jaringan kontak. 
-- Untuk menargetkan warga Gaza dan memperkuat pengawasan digital terhadap warga Gaza.  
-Berikut rincian teknisnya:
----
-
-#### ** Pelaku Operasi**
+- Untuk menargetkan warga Gaza dan memperkuat pengawasan digital terhadap warga Gaza. Berikut rincian teknisnya:
+ 
+ 
+####  Pelaku Operasi 
 - **Latar Belakang**: "Former" Israeli Unit 8200 officer
 - **Spesialisasi**: Pengembangan AI targetting, surveillance massal, dan cyber warfare
 
@@ -29,7 +28,7 @@ Berikut rincian teknisnya:
 "Adam Project"  muncul sebagai “platform donasi” dan wajah “humanitarian aid ” tapi sebenarnya **alat infiltrasi** **front-end** untuk melanjutkan pengumpulan data.
  
 ---
-#### ** Modus Operandi**
+####  Modus Operandi 
 - **Platform Claims (Topeng bantuan)**: mengaku membantu warga Gaza " menerima donasi untuk Gaza"
 - **Kredibilitas Palsu**: Mengklaim sebagai platform "verified" dan "trusted"
  - **Syarat Utama**: **Penerima bantuan Wajib melalui verification process** sebelum donasi dibagikan
@@ -43,7 +42,7 @@ Berikut rincian teknisnya:
  - **Network Disruption and Distraction**: Memecah koordinasi jaringan perlawanan, dengan Menyebarkan ketakutan dan kecurigaan di komunitas, sehingga sibuk verifikasi, bukan fokus pada solidaritas nyata.  
  
 ---
-   #### **⚠️ Risiko Data Biometrik dan Bahaya Spesifik bagi Warga Gaza** **Verification Process** biasanya meminta:
+   ####  ⚠️ Risiko Data Biometrik dan Bahaya Spesifik **Verification Process** bagi Warga Gaza :
 
    - Identitas lengkap (nama, alamat, keluarga)
   - Bukti lokasi (foto/dokumen rumah)
