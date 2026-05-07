@@ -89,10 +89,10 @@ Ini bukanlah operasi baru - pola serupa telah terjadi:
   
 ---
 
-### **Kesimpulan**
+### **Kesimpulan**  Adam Project → Trojan Horse Aid berbasis **verifikasi data** : 
 
-** Adam Project → Trojan Horse Aid berbasis **verifikasi data** : 
-- Menjadi "peluru" yang menembak lokasi dan identitas pejuang Palestina, yang   bisa di-target oleh sistem AI militer Israel seperti Gospel dan Lavender.
+
+ - Menjadi "peluru" yang menembak lokasi dan identitas pejuang Palestina, yang   bisa di-target oleh sistem AI militer Israel seperti Gospel dan Lavender.
 - itu adalah operasi intelijen Israel yang menggunakan kebutuhan mendesak warga Gaza sebagai umpan untuk mengumpulkan data yang bisa digunakan dalam genosida.**
  👉   **Narasi bantuan** jadi alat legitimasi, menutup kritik. Wajah berbeda, tapi pola sama: **bantuan dijadikan pintu masuk kontrol**. 
 
