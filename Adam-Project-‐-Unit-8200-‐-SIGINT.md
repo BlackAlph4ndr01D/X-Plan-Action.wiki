@@ -123,7 +123,6 @@ Pola alumni 8200 jelas: mereka sering mendirikan lembaga atau proyek dengan labe
  
 
 
----
-
+ ## [[Digital Colonization named Adam Project]]
  
  
