@@ -41,5 +41,5 @@ Bantuan yang benar tidak perlu mengorbankan privasi dan keselamatan penerima.
 ---
 
  
- ## “[[Cara Membedakan Bantuan Asli vs Trojan Horse Aid]]”?
+ ## “[[Cara Membedakan Bantuan Asli vs Trojan Horse Aid]]”? >> [[Trojan Horse Aid Variants]]
  
