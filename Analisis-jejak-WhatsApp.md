@@ -62,4 +62,4 @@ Dari chat biasa:
 - Lebih aman: Bukti transfer bank + foto struk tanpa wajah.
 - Untuk komunikasi sensitif: Gunakan **Signal** (lebih terenkripsi).
  
-## [[Analisa Discord Server RadioWatermelon]]
+##  [Analisa Discord Server RadioWatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Analisa--Discord-Server-RadioWatermelon)
