@@ -56,4 +56,4 @@ Korban Gaza yang sedang kelaparan dan butuh uang malah diminta memberikan data y
 
 Kalau kamu punya contoh video atau screenshot metadata dari Radiowatermelon, kirim aja (deskripsikan saja), biar aku analisis lebih spesifik.
 
-## [[Cara cek metadata video manual]]   
+## [[Cara Cek Metadata Video Secara Manual]]   
