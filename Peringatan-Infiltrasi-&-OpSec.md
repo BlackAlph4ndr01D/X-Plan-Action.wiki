@@ -30,6 +30,7 @@ Pola yang lo lihat **sangat tidak wajar** untuk gerakan kemanusiaan Palestina be
 Ini **lebih mirip operasi pengaruh yang dirancang untuk merusak dari dalam** daripada kesalahan volunteer biasa.
  
 
-PR buat penyusun:
+Homework buat penyusun:
 - Buat thread expose pola ini (netral tapi tajam).
  
+## [[Analisis jejak digital Discord]]
