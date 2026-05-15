@@ -79,4 +79,4 @@ Ini akan menampilkan hampir semua metadata video.
 - Lebih aman: Kirim **screenshot bukti transfer bank** daripada video wajah.
 
 Mau saya buat **panduan lengkap dengan gambar** atau cara strip metadata di HP Android/iPhone?
- 
+ ## [[Analisis forensik metadata video]]
