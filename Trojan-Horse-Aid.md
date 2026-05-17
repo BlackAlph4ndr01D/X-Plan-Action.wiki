@@ -70,3 +70,4 @@ Apakah  Unit 8200 atau Mossad secara langsung mengendalikan atau terlibat dalam 
 
 next “[[Red Flags Trojan Horse Aid]]” dalam bentuk tabel?
  
+## [Trojan Horse Aid dan Penargetan Pejuang Perlawanan](https://github.com/BlackAlph4ndr01D/Daftar-Militer-AI-zionis-israel-part.2/wiki/Trojan-Horse-Aid-dan-Penargetan-Pejuang-Perlawanan)
