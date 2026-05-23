@@ -37,7 +37,7 @@ Hasbara bukan sekadar “penjelasan publik” atau PR biasa. Di era 2023–2026,
    - Video AI-generated yang menunjukkan “Hamas bersembunyi di bawah rumah sakit”.
    - Cyabra dan tools serupa memantau & menekan narasi yang berbahaya bagi Israel.
 
-**Inti yang Paling Gelap (No Sugar Coating):**
+**Inti yang Paling Gelap  :**
 
 Hasbara bukan sekadar propaganda. Ia adalah **sistem pertahanan naratif** yang melindungi mesin pembunuh algoritmik (Lavender, Gospel, Nimbus). 
 
