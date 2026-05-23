@@ -153,4 +153,4 @@ Mereka menggunakan manusia dan akun sebagai **perisai bertingkat** — semakin d
 Ini adalah bukti bahwa operasi ini bukan gerakan kemanusiaan murni, melainkan operasi yang menggunakan pola **intelijen** — di mana aset luar boleh dikorbankan demi kelangsungan misi utama.
 
 ---
- 
+ ## [[Hannibal Protocol di level psyops]]
