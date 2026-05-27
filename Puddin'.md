@@ -36,7 +36,7 @@ Berikut adalah **pemetaan struktur lengkap** berdasarkan data terkini. Saya susu
 - **@MissRinaIdrus**: **Lapisan 1 (Strategic Core)** — secara eksplisit "Team @RadioWatermelon".
 - **@olivelacedpen**: **Lapisan 5 (Peripheral)** — mendukung kampanye terkait Radiowatermelon.
 - **@Linaim_Zen, @jelinaangelll, @WarFrontIntel, @laciefarias**: 
-**Hubungan akun-akun Twitter/X yang di sebut (@Linaim_Zen, @jelinaangelll, @WarFrontIntel, @laciefarias) dengan jaringan Radiowatermelon tampaknya bukan hubungan resmi, melainkan pola interaksi narasi: akun-akun ini ikut menyebarkan, menguatkan, atau mengulang framing yang mirip dengan modus “Trojan Horse Aid” Radiowatermelon.**  
+**Hubungan akun-akun Twitter/X yang di sebut dengan jaringan Radiowatermelon tampaknya bukan hubungan resmi, melainkan pola interaksi narasi: akun-akun ini ikut menyebarkan, menguatkan, atau mengulang framing yang mirip dengan modus “Trojan Horse Aid” Radiowatermelon.**  
 
 ---
 
