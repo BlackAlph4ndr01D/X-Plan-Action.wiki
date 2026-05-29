@@ -1,4 +1,14 @@
 >> Copilot Vers
+---
+
+##   ⚠️ Inti Analisis
+Struktur ini bekerja seperti **rantai distribusi propaganda digital**:  
+ 
+- **Hulu** → sumber narasi palsu → produksi narasi.  
+- **Akar** → pembungkus intelektual → legitimasi.  
+- **Batang** → penguat sosial → amplifikasi..  
+- **Cabang** → ekspansi publik.  
+- **Hilir** → efek normalisasi.  
 
  **struktur jaringan akun Radiowatermelon dari akar sampai cabang**, termasuk akun‑akun  : 
  - @Linaim_Zen, 
@@ -12,6 +22,7 @@
 pola yang muncul adalah **rantai amplifikasi narasi Trojan Horse Aid**: dari hulu (pencipta narasi) ke hilir (penyebar dan penguat sosial).  
 
 ---
+
 
 ## 🌐 Struktur Jaringan Radiowatermelon
 | **Lapisan** | **Akun/Peran** | **Fungsi Utama** | **Dampak** |
@@ -41,24 +52,42 @@ pola yang muncul adalah **rantai amplifikasi narasi Trojan Horse Aid**: dari hul
 
 ---
 
-##   ⚠️ Inti Analisis
-Struktur ini bekerja seperti **rantai distribusi propaganda digital**:  
+ # ADDENDUM
+
  
+---
 
-
-- **Hulu** → sumber narasi palsu → produksi narasi.  
-- **Akar** → pembungkus intelektual → legitimasi.  
-- **Batang** → penguat sosial → amplifikasi..  
-- **Cabang** → ekspansi publik.  
-- **Hilir** → efek normalisasi.  
-
-
+## 📊 Struktur Jaringan Radiowatermelon × Amplifikasi
+| **Lapisan** | **Akun** | **Fungsi** | **Efek** |
+| :--- | :--- | :--- | :--- |
+| **Inti Hulu (Produksi Narasi)** | Radiowatermelon | Membuat konten “solidaritas Gaza” dengan syarat performa | Trojan Horse Aid, kontrol narasi |
+| **Akar (Legitimasi Analitik)** | @WarFrontIntel, @leftieleo | Analisis militer/geopolitik, kutip Radiowatermelon | Memberi kesan kredibilitas strategis |
+| **Batang (Amplifikasi Sosial)** | @Linaim_Zen, @jelinaangelll, @laciefarias | Retweet, komentar, dukungan emosional | Echo chamber solidaritas palsu |
+| **Cabang (Ekspansi Narasi)** | @olivelacedpen, @MissRinaIdrus, @Skafou8Cie, @GenXDutchess | Menyebarkan ke komunitas non‑politik & lifestyle | Memperluas jangkauan ke audiens awam |
+| **Ranting (Penguat Publik)** | @Just_Ice4Pal, @JimmyJ4thewin, @YodaBoost, @OliveCampaigns | Aktivisme digital, kampanye, hashtag | Mendorong viralitas narasi |
+| **Hilir (Normalisasi Publik)** | @ronaldlirumo, @David3131313, @KenIzzB90 | Like, komentar, interaksi ringan | Normalisasi narasi di ruang publik |
 
 ---
+
+## ⚙️ Mekanisme
+1. **Radiowatermelon** → produksi narasi Trojan Horse.  
+2. **Akun akar** → bungkus analitik agar tampak kredibel.  
+3. **Akun batang** → amplifikasi sosial, solidaritas emosional.  
+4. **Akun cabang** → ekspansi ke komunitas awam.  
+5. **Akun ranting** → kampanye digital, hashtag, boosting.  
+6. **Publik hilir** → ikut menyebarkan tanpa verifikasi → normalisasi propaganda.  
+
+---
+
+## 📌 Inti Analisis
+- **Radiowatermelon** = pusat narasi palsu.  
+- **Akun lain** = fungsi distribusi & amplifikasi.  
+- **Efek sistemik** = menciptakan ilusi dukungan luas, padahal hasil echo chamber & infiltrasi narasi.  
+
   
- 
-## [[Puddin]]
- 
----
 
+
+  ## [[Puddin]]
+ 
+ 
   
