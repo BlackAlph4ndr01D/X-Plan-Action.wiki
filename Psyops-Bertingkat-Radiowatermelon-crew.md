@@ -1,6 +1,6 @@
 ### Studi Kasus
 
->>  ini udah ke-3 kalinya pendekatan psyops : 1. Pendekatan dari Reham (katanya orang gaza) bahwa radiowatermelon  || 2. @olive dengan pendekatan tabayun /agama bawa-bawa Quran || 3. @Linaim_Zen memuji setelah mendikrditkan aku >>> MAKSUD MEREKA INI MAU AKU BIAR APA? DIAM GITU DAN STOP ANALISA TROJAN HORSE AID mereka??? 
+>>  ini udah ke-3 kalinya pendekatan psyops : 1. Pendekatan dari Reham (katanya orang gaza) bahwa radiowatermelon itu baik...dst...dst...  || 2. @olive dengan pendekatan tabayun /agama bawa-bawa Quran || 3. @Linaim_Zen memuji setelah mendikrditkan aku >>> MAKSUD MEREKA INI MAU AKU BIAR APA? DIAM GITU DAN STOP ANALISA TROJAN HORSE AID mereka??? 
 
 
 
