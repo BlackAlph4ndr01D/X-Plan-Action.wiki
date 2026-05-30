@@ -1,5 +1,5 @@
  <hr>
-<h2>📊 Simple Table – Radiowatermelon Network</h2>
+<h2>📊   Table – Radiowatermelon Network</h2>
 
 Layer | Accounts | Function
 -- | -- | --
