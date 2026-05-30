@@ -1,24 +1,26 @@
  <hr>
-<h2>📊 Simple Tabel Radiowatermelon Network</h2>
+<h2>📊 Simple Table – Radiowatermelon Network</h2>
 
-Lapisan | Komponen Akun | Fungsi
+Layer | Accounts | Function
 -- | -- | --
-0: Core Broadcast Node | @RadioWatermelon, @MissRinaIdrus, @OliveCampaigns, @you4gaza | Pusat narasi: bungkus propaganda dengan simbol “Aid” (semangka & zaitun) untuk simpati & donasi
-1: Amplifiers | @LeftieLeo, @MissRinaIdrus, @summerinthe6ix, @muslimah_mary, @oliveegirl | Perluas jangkauan, tarik simpati progresif, muslim, anak muda
-2: Emotional Buffer | @jelinaangelll, @olivelacedpen, @GenXDutchess | Tameng emosional: narasi sedih/teologis untuk guilt‑tripping
-3: Attack Dogs | @LeftieLeo, @MissRinaIdrus, @bnetanyahood, @NoEpsteins, @jelinaangelll, @WarFrontIntel, @laciefarias | Intimidasi: serang balik pengkritik dengan framing moral, labeling, tuduhan, DARVO
-4: Noise Generators | @bnetanyahood, @WarFrontIntel | Umpan kemarahan: konten ekstrem untuk memetakan akun vokal
-5: Bot Farms | @funntsu, @yodaboost, @yoda_in_honda, @TheLemming5, @sukarnoandjfk, @IrisSosaAuster, @NoEpsteins, @Linaim_Zen, @laciefarias, @JimmyJ4thewin | Infrastruktur: retweet massal, komentar, meme/humor viral agar terlihat organik
-6: Normalizers | @TheLemming5, @sukarnoandjfk, @IrisSosaAuster, @NoEpsteins, @you4gaza, @Skafou8Cie, @Just_Ice4Pal, @KenIzzB90, @ronaldlirumo, @David3131313 | Normalisasi: bawa narasi ke audiens non‑politik, kesan gerakan mainstream
+0: Core Broadcast Node | @RadioWatermelon, @MissRinaIdrus, @OliveCampaigns, @you4gaza | Narrative hub: wrap propaganda with “Aid” symbols (watermelon & olive) to gain sympathy and donations
+1: Amplifiers | @LeftieLeo, @MissRinaIdrus, @summerinthe6ix, @muslimah_mary, @oliveegirl | Expand reach: attract progressive, Muslim, and youth audiences
+2: Emotional Buffer | @jelinaangelll, @olivelacedpen, @GenXDutchess | Emotional shield: sad stories or religious quotes for guilt‑tripping critics
+3: Attack Dogs | @LeftieLeo, @MissRinaIdrus, @bnetanyahood, @NoEpsteins, @jelinaangelll, @WarFrontIntel, @laciefarias | Intimidation: attack critics with moral framing, labeling, accusations, DARVO tactics
+4: Noise Generators | @bnetanyahood, @WarFrontIntel | Anger bait: extreme content to trigger emotional reactions and map vocal accounts
+5: Bot Farms | @funntsu, @yodaboost, @yoda_in_honda, @TheLemming5, @sukarnoandjfk, @IrisSosaAuster, @NoEpsteins, @Linaim_Zen, @laciefarias, @JimmyJ4thewin | Infrastructure: mass retweets, coordinated comments, memes/humor to look “organic”
+6: Normalizers | @TheLemming5, @sukarnoandjfk, @IrisSosaAuster, @NoEpsteins, @you4gaza, @Skafou8Cie, @Just_Ice4Pal, @KenIzzB90, @ronaldlirumo, @David3131313 | Public normalization: push narrative to non‑political audiences, make it look mainstream
 
 
 <hr>
-<h2>🌱 Intinya</h2>
-<p>Struktur ini adalah <strong>mesin propaganda bertingkat</strong>:</p>
+<h2>🌱 Key Takeaway</h2>
+<p>This is a <strong>layered propaganda machine</strong>:</p>
 <ul>
-<li><strong>Core</strong> → produksi narasi Trojan Horse Aid.</li>
-<li><strong>Amplifiers &amp; Buffer</strong> → memperluas jangkauan &amp; melindungi narasi.</li>
-<li><strong>Attack Dogs &amp; Noise Generators</strong> → menyerang balik pengkritik &amp; memancing emosi.</li>
-<li><strong>Bot Farms &amp; Normalizers</strong> → menjaga narasi tetap ramai, trending, dan terlihat mainstream.</li>
+<li><strong>Core</strong> → produce Trojan Horse Aid narrative.</li>
+<li><strong>Amplifiers &amp; Buffer</strong> → spread reach and protect narrative with emotional shields.</li>
+<li><strong>Attack Dogs &amp; Noise Generators</strong> → strike back at critics and stir emotions.</li>
+<li><strong>Bot Farms &amp; Normalizers</strong> → keep the narrative trending and make it appear widely accepted.</li>
 </ul>
  
+ 
+## [[To be concluded Radiowatermelon]]
