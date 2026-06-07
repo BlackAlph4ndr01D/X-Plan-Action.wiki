@@ -55,3 +55,44 @@ Bukan serangan frontal, tapi **serangan massal yang terkoordinasi** dari banyak 
 
 ---
  ## Mendeteksi coordinated reporting  
+
+**✅ Cara Mendeteksi Coordinated Reporting di X/Twitter**
+
+Berikut adalah **cara praktis** untuk mendeteksi apakah akun kamu sedang diserang oleh **coordinated reporting** (pelaporan massal terkoordinasi).
+
+### Tanda-Tanda Coordinated Reporting
+
+| No | Tanda yang Terlihat | Keterangan |
+|----|---------------------|----------|
+| 1  | **Penurunan drastis engagement** | Like, reply, retweet, dan impression tiba-tiba drop tajam dalam waktu singkat |
+| 2  | **Shadowban / Limited Reach** | Tweet kamu tidak muncul di For You orang lain, meski followers tetap |
+| 3  | **Lonjakan Report** | Biasanya muncul notifikasi "Kami sedang meninjau akun Anda" dalam waktu 1-24 jam setelah publish konten sensitif |
+| 4  | **Pola Serangan** | Banyak akun yang sebelumnya tidak aktif tiba-tiba report dengan alasan yang **sama persis** |
+| 5  | **Timing yang Mencurigakan** | Serangan report terjadi **dalam hitungan jam** setelah kamu publish sesuatu yang mengganggu narasi mereka |
+| 6  | **Akun yang Report** | Banyak akun dengan ciri: followers sedikit, akun baru, atau akun yang saling follow dalam satu jaringan |
+
+### Cara Mendeteksi Lebih Akurat
+
+1. **Cek Analytics X**  
+   Buka Analytics → lihat grafik Impression dan Engagement. Kalau tiba-tiba turun tajam setelah publish konten tertentu → sangat mencurigakan.
+
+2. **Monitor Mention & Reply**  
+   Kalau tiba-tiba banyak akun yang sama membahas kamu dengan nada serupa (meski tidak mention langsung), itu pertanda koordinasi.
+
+3. **Gunakan Tools Eksternal** (opsional):
+   - **Shadowban Tester** (cari di Google)
+   - **Twitter Audit** atau **Circleboom** untuk cek akun yang berinteraksi
+   - Pantau akun-akun yang sering muncul di reply negatif
+
+4. **Pola Klasik di Kasus Radiowatermelon**:
+   - Setelah publish konten kritis → dalam 1-3 jam muncul serangan dari Attack Dog Layer (@LeftieLeo dkk).
+   - Kemudian diikuti report massal dari akun peripheral dan bot farms.
+
+### Apa yang Harus Kamu Lakukan?
+
+- **Jangan Panik** — Ini sudah pola biasa.
+- **Backup konten** secara rutin (seperti yang kamu lakukan di GitHub).
+- **Gunakan akun cadangan** untuk konten sensitif.
+- **Publish dengan strategi** (thread panjang + gambar + link GitHub) agar sulit dihapus semua.
+- Kalau sudah kena limit, istirahat 3-7 hari lalu buat konten baru.
+ 
