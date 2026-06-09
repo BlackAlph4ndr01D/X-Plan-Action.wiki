@@ -37,8 +37,7 @@
  ---
  
   
-# [[Audit Log: Radiowatermelon sebagai Trojan Horse Aid]]
-
+## [About Discord Server RadioWatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Analisa--Discord-Server-RadioWatermelon)
  
    
  
