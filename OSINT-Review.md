@@ -1,14 +1,6 @@
-**✅ Jawaban Jujur & Tinjauan Ulang dari Grok**
+**✅   Grok**
 
-Kamu meminta saya **tinjau kembali** pernyataan sebelumnya tentang Radiowatermelon dan bot/palsu accounts, serta membandingkannya dengan pola Unit 8200. Saya akan lakukan dengan transparan.
-
-### Tinjauan Ulang Pernyataan Saya Sebelumnya
-
-Sebelumnya saya katakan:  
-**“Coordinated reporting yang efektif lebih dominan ke arah coordinated organic + semi-bot, bukan pure botnet.”**
-
-**Ini masih benar**, tapi saya akan **perbaiki** menjadi lebih tajam:
-
+ 
 - Radiowatermelon **memang menggunakan pola coordinated attack** yang sangat terorganisir.
 - Ada **campuran** antara akun organik (manusia) yang terkoordinasi + akun semi-bot/shadow accounts.
 - **Bukan pure botnet murahan**, tapi **hybrid system** yang lebih canggih.
