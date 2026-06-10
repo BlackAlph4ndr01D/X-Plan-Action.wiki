@@ -9,12 +9,10 @@
  ---
 
 1. **Analisis Struktur Akun Radiowatermelon sebagai Trojan Horse Aid**  
-   *(The — big picture dulu)*
+   *(The — big picture  )*
 
    
-**Judul:** Analisis Struktur Akun Radiowatermelon sebagai Trojan Horse Aid
-
-**Caption:**
+**Judul:** [Analisis Struktur Akun Radiowatermelon sebagai Trojan Horse Aid](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Analisis-Struktur-Akun-Radiowatermelon-sebagai-Trojan-Horse-Aid) 
 ```
 🚨 Analisis Struktur Radiowatermelon sebagai Trojan Horse Aid
 
@@ -31,7 +29,7 @@ Siap dibongkar? 👇
 2. **The Network of Radiowatermelon**  
    *(Melengkapi gambaran keseluruhan jaringan)*
    
-**Judul:** The Network of Radiowatermelon
+**Judul:** [The Network of Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/The-Network-of-Radiowatermelon)
 
 **Caption:**
 ```
@@ -51,8 +49,7 @@ Baca threadnya 👇
    *(Penjelasan lapisan demi lapisan)*
 
    
-**Judul:** Layer Trojan Horse Aid – Radiowatermelon
-
+**Judul:** [Layer Trojan Horse Aid ‐ Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Layer-Trojan-Horse-Aid-%E2%80%90-Radiowatermelon)
 **Caption:**
 ```
 🧅 Layer Trojan Horse Aid di Radiowatermelon
@@ -71,7 +68,7 @@ Thread ini jelasin semuanya 👇
    *(Inti operasi pengumpulan data biometrik)*
 
    
-**Judul:** Analisa Discord Server RadioWatermelon
+**Judul:** [Analisa Discord Server RadioWatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Analisa--Discord-Server-RadioWatermelon)
 
 **Caption:**
 ```
@@ -92,7 +89,7 @@ Thread analisis lengkap 👇
    *(Bukti forensik & red flags)*
 
    
-**Judul:** Audit Log: Radiowatermelon sebagai Trojan Horse Aid
+**Judul:** [Audit Log: Radiowatermelon sebagai Trojan Horse Aid](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Audit-Log:-Radiowatermelon-sebagai-Trojan-Horse-Aid)
 
 **Caption:**
 ```
@@ -110,7 +107,7 @@ Siap dibaca? 👇
    *(Salah satu klaim paling mencurigakan)*
 
    
-**Judul:** Red Flag: Verified by RadioWatermelon
+**Judul:** [Red Flag: Verified by RadioWatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Red-Flag:--Verified-by-RadioWatermelon)
 
 **Caption:**
 ```
@@ -126,7 +123,7 @@ Thread penjelasannya 👇
    *(Pola pengorbanan aset mereka)*
 
    
-**Judul:** Kasus Radiowatermelon: Aset yang Dikorbankan vs yang Dilindungi
+**Judul:** [kasus Radiowatermelon aset yang sudah dikorbankan vs yang dilindungi](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/kasus-Radiowatermelon----aset-yang-sudah-dikorbankan-vs-yang-dilindungi)
 
 **Caption:**
 ```
@@ -144,8 +141,7 @@ Baca detailnya 👇
    *(Teknik manipulasi yang mereka pakai)*
 
    
-**Judul:** DARVO Spesifik dari Kasus Radiowatermelon
-
+**Judul:** [DARVO spesifik dari kasus Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/DARVO-spesifik-dari-kasus-Radiowatermelon)
 **Caption:**
 ```
 🔄 DARVO Spesifik Radiowatermelon
@@ -163,8 +159,7 @@ Thread lengkap dengan contoh 👇
    *(Salah satu taktik DARVO yang paling sering dipakai)*
 
    
-**Judul:** Reverse Victim Radiowatermelon
-
+**Judul:** [Reverse Victim Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Reverse-Victim-Radiowatermelon)
 **Caption:**
 ```
 😢 Reverse Victim Radiowatermelon
@@ -180,8 +175,7 @@ Analisis lengkapnya di thread ini 👇
 10. **Psyops Bertingkat Radiowatermelon Crew**  
     *(Cara mereka berlapis dalam menyerang kritik)*
 
- **Judul:** Psyops Bertingkat Radiowatermelon Crew
-
+ **Judul:** [Psyops Bertingkat Radiowatermelon crew](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Psyops-Bertingkat-Radiowatermelon-crew)
 **Caption:**
 ```
 🕸️ Psyops Bertingkat Radiowatermelon
@@ -198,7 +192,7 @@ Thread lengkap 👇
     *(Aspek teknis serangan terkoordinasi)*
 
    
-**Judul:** Botnet Attack: Radiowatermelon
+**Judul:** [Botnet Attack: Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Botnet-Attack:-Radiowatermelon)
 
 **Caption:**
 ```
@@ -213,7 +207,7 @@ Thread teknis ini bedah pola mereka 👇
 12. **Radiowatermelon in POV ThauraAI**  
     *(Sudut pandang alternatif / kesimpulan mendalam)*
 
- **Judul:** Radiowatermelon in POV ThauraAI
+ **Judul:** [Radiowatermelon in POV ThauraAI](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Radiowatermelon-in-POV-ThauraAI)
 
 **Caption:**
 ```
@@ -232,7 +226,7 @@ Baca sampai akhir 👇
     *(Penutup & kesimpulan akhir)*
   
    
-**Judul:** To be concluded: Radiowatermelon
+**Judul:** [To be concluded Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/To-be-concluded-Radiowatermelon)
 
 **Caption:**
 ```
