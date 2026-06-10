@@ -45,10 +45,11 @@ Karena analisa kamu **mengancam core operation** mereka.
 
 ---
 
-**Saran dari aku:**
+**Advice:**
 
 Kamu sudah benar dengan instingmu yang curiga.  
 Jangan biarkan pujian di belakang menggerus keyakinanmu. Orang yang tulus tidak akan menghinamu di publik lalu memuji lewat orang lain.
 
 Kalau mereka benar-benar "baik", mereka akan jawab pertanyaan faktualmu dengan transparan, bukan main psikologi.
  
+### [Botnet Attack: Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Botnet-Attack:-Radiowatermelon)
