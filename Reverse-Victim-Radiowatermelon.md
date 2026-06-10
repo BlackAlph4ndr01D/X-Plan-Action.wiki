@@ -58,4 +58,4 @@ Mereka mengeksploitasi korban untuk mendapatkan data, lalu menggunakan korban it
 
 Teknik ini sangat kejam karena memanfaatkan empati manusia untuk melanjutkan eksploitasi.
  ---
-## [[Etika pengumpulan data kemanusiaan]]
+## [Psyops Bertingkat Radiowatermelon crew](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Psyops-Bertingkat-Radiowatermelon-crew) atau mau jumping topic ke [[Etika pengumpulan data kemanusiaan]] ??
