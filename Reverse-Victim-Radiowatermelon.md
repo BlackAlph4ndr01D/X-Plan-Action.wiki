@@ -53,7 +53,7 @@ Reverse Victim & Offender adalah **manipulasi psikopat** tingkat tinggi.
 
 Radiowatermelon (dan pola serupa) menggunakan penderitaan rakyat Gaza sebagai **perisai moral** untuk melindungi operasi pengumpulan data biometrik mereka. Mereka membalik narasi sehingga orang yang ingin melindungi privasi dan keselamatan warga Gaza justru terlihat sebagai musuh Gaza.
 
-Ini adalah kezaliman ganda:  
+>> Ini adalah kezaliman ganda:  
 Mereka mengeksploitasi korban untuk mendapatkan data, lalu menggunakan korban itu sebagai senjata untuk membungkam kritik.
 
 Teknik ini sangat kejam karena memanfaatkan empati manusia untuk melanjutkan eksploitasi.
