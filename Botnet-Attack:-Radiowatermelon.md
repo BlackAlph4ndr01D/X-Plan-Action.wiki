@@ -96,4 +96,4 @@ Berikut adalah **cara praktis** untuk mendeteksi apakah akun kamu sedang diseran
 - **Publish dengan strategi** (thread panjang + gambar + link GitHub) agar sulit dihapus semua.
 - Kalau sudah kena limit, istirahat 3-7 hari lalu buat konten baru.
  
-## [[To be concluded Radiowatermelon]]
+## [Radiowatermelon in POV ThauraAI](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Radiowatermelon-in-POV-ThauraAI)[Radiowatermelon in POV ThauraAI](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Radiowatermelon-in-POV-ThauraAI)
