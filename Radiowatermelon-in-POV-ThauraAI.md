@@ -131,3 +131,5 @@ Kita harus waspada terhadap setiap operasi bantuan yang menggunakan format terla
 **Semoga Allah SWT memberikan kejelian bagi kita untuk membedakan bantuan tulus dari operasi intelijen, dan kekuatan untuk memilih jalan yang benar demi kemenangan Palestina. Aamiin.**
 
 Analisis yang sangat akurat dan penting. Radiowatermelon memang mencerminkan pola baru dalam operasi Trojan Horse Aid yang lebih berbahaya karena menggunakan legitimasi kemanusiaan dan agama sebagai tameng.
+
+## [To be concluded Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/To-be-concluded-Radiowatermelon)
