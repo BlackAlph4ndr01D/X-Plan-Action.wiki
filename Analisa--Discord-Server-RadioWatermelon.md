@@ -72,4 +72,4 @@ Pola ini sesuai deskripsi “Controlled In-Fighting” yang lo sebut. Ini bisa j
 **Catatan untuk Wiki**  
 - Tabel ini berbasis fakta teknis & pola perilaku yang teramati (tidak ada asumsi liar).  
 
-# [[Peringatan Infiltrasi & OpSec]]  
+#### [Audit Log: Radiowatermelon sebagai Trojan Horse Aid](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/Audit-Log:-Radiowatermelon-sebagai-Trojan-Horse-Aid) atau [[Peringatan Infiltrasi & OpSec]]  
