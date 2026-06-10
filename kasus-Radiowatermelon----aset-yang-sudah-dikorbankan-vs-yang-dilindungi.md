@@ -168,4 +168,4 @@ Radiowatermelon rela mengorbankan **manusia dan akun** di garis depan (seperti L
 Ini adalah aplikasi paling nyata dari **Hannibal Protocol di dunia bantuan**:  
 **Lebih baik beberapa aset (akun & orang) dikorbankan, daripada narasi "Kami Penolong Gaza" dan sistem pengumpulan data hancur.**
 
- ## [[Analisis pola Hannibal Protocol]] >> [[Hannibal Protocol di level psyops]]
+#### [DARVO spesifik dari kasus Radiowatermelon](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/DARVO-spesifik-dari-kasus-Radiowatermelon) >>> [[Analisis pola Hannibal Protocol]] >> [[Hannibal Protocol di level psyops]]
