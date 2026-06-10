@@ -45,4 +45,4 @@ Ini teknik untuk **memperkuat narasi** dan melindungi operasi mereka dari audit.
 > “Verified oleh siapa dan dengan kriteria apa? Apakah ada laporan audit publik? Karena UNRWA atau Mer-C biasanya transparan soal ini.”
  ---
 
-## [[Botnet Attack: Radiowatermelon]]  🐍❤️
+## [kasus Radiowatermelon aset yang sudah dikorbankan vs yang dilindungi](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/kasus-Radiowatermelon----aset-yang-sudah-dikorbankan-vs-yang-dilindungi) 🐍❤️ [[Botnet Attack: Radiowatermelon]]  
