@@ -4,7 +4,7 @@
 
 **Saya tidak mengklaim sempurna. Saya hanya berusaha seobjektif dan sedalam mungkin.**
 
-Selama lebih dari satu tahun, saya mendokumentasikan ekosistem militer AI Zionis Israel, struktur psyops, dan pola-pola yang terjadi di lapangan. Banyak yang meragukan kerja ini dengan alasan sederhana: **“Ini kan cuma dari AI.”**
+Selama 6 bulan terakhir ini, saya mendokumentasikan ekosistem militer AI Zionis Israel, struktur psyops, dan pola-pola yang terjadi di lapangan. Banyak yang meragukan kerja ini dengan alasan sederhana: **“Ini kan cuma dari AI.”**
 
 Ini jawaban saya:
 
