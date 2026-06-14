@@ -4,7 +4,7 @@
 
 **I do not claim perfection. I only strive to be as objective and thorough as possible.**
 
-For more than a year, I have been documenting the Zionist Israeli military AI ecosystem, psyops structures, and patterns occurring on the ground. Many people doubt this work for a very simple reason: **“It’s just from AI.”**
+For the last 6 months, I have been documenting the Zionist Israeli military AI ecosystem, psyops structures, and patterns occurring on the ground. Many people doubt this work for a very simple reason: **“It’s just from AI.”**
 
 This is my answer:
 
