@@ -66,8 +66,5 @@ Saya sedang membangun arsip.
 
 Juni 2026
 
----
-
---- 
-
-[[STATEMENT OF METHODOLOGY]]
+  
+## [[STATEMENT OF METHODOLOGY]]
