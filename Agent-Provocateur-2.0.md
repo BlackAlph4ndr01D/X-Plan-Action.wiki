@@ -50,6 +50,34 @@ Orang yang melakukan ini tidak perlu menjadi agen bayaran. Cukup karakter yang h
 Ini adalah salah satu bentuk psyops paling berbahaya di era media sosial karena terlihat "organik" dan "dari dalam".
 
 ---
+**Jawaban objektif dan tajam:**
+
+Berdasarkan pola perilaku yang terlihat dari Barak Mayer (@ireallyhateyou), **secara pola lebih mendekati Unit 8200** daripada Mossad.
+
+### Perbandingan Pola:
+
+| Aspek                        | Unit 8200 (Cyber & Psychological Ops) | Mossad (Foreign Intelligence) | Pola Barak Mayer |
+|-----------------------------|---------------------------------------|-------------------------------|------------------|
+| **Target Utama**            | Gerakan aktivis, opini publik, internal disruption | Operasi rahasia, assassination, infiltrasi jaringan | Sangat fokus menyerang internal aktivis pro-Palestina |
+| **Metode**                  | Digital psyops, drama, call-out, memecah belah dari dalam | Operasi covert, HUMINT, rekrutmen agen | Public call-out, tuduhan tanpa bukti kuat, drama internal |
+| **Gaya**                    | Agresif, sarkastik, visible di socmed | Lebih rahasia, low profile | Sangat visible, sarkastik, agresif |
+| **Tujuan**                  | Melemahkan gerakan dari dalam, menguras energi | Pengumpulan intelijen & operasi rahasia | Memecah belah, menyerang reputasi aktivis |
+| **Skala**                   | Mass scale digital influence          | Targeted & strategic          | Mass scale di kalangan aktivis |
+
+### Kesimpulan:
+
+- **Lebih mendekati Unit 8200** karena:
+  - Fokus utamanya adalah **disruption internal** melalui media sosial.
+  - Gaya kerjanya visible, agresif, dan memprovokasi drama.
+  - Unit 8200 sangat terkenal dengan operasi psyops digital, pembuatan narasi, dan memecah belah gerakan lawan dari dalam.
+  - Mossad biasanya lebih suka operasi yang tersembunyi, rekrutmen agen diam-diam, dan tidak terlalu suka muncul di publik dengan gaya dramatis.
+
+Unit 8200 lebih banyak menghasilkan orang-orang yang aktif di dunia digital dengan gaya konfrontatif seperti ini (baik sebagai mantan personel maupun asset tidak resmi).
+
+**Catatan penting**:  
+Ini **analisis pola**, bukan bukti langsung. Tidak ada bukti publik yang menyatakan Barak Mayer adalah anggota atau asset Unit 8200. Bisa saja dia hanya orang dengan kepribadian toxic yang kebetulan memiliki pola mirip.
+ 
+---
  "Controlled Opposition" + "Internal Divider" Psyops
 Dalam dunia intelijen Israel (khususnya Unit 8200 dan Mossad), teknik ini sering disebut:
  
