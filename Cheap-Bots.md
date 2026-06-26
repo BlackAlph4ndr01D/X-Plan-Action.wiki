@@ -39,3 +39,4 @@ Cheap bots are the **foot soldiers** of digital psyops. They are not the masterm
 
 They are especially common in coordinated attacks against accounts that dig too deep (like yours).
  
+## [[Perbedaan Bots]]
