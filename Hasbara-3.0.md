@@ -1,4 +1,4 @@
-**✅ Hasbara 3.0 – Penjelasan **
+### ✅ Hasbara 3.0 – Penjelasan 
 
 Fokus utamanya bukan lagi membela Israel secara terbuka, melainkan **menghancurkan gerakan pro-Palestina dari dalam** melalui infiltrasi, provokasi, dan perpecahan internal.
 ---
