@@ -35,4 +35,9 @@ Kelompok inti Radiowatermelon menunjukkan **keselarasan pola yang sangat tinggi 
 
 Ini memperkuat dugaan bahwa operasi ini adalah bentuk infiltrasi atau influence operation yang canggih.
 
-Next tabel yang lebih detail atau analisis per lapisan (Core, Attack Dog, Moral Buffer, dll)?
+Next : 
+- tabel yang lebih detail 
+-  analisis per lapisan (Core, Attack Dog, Moral Buffer, dll)?
+
+- Analisis detail lapisan Moral buffer 
+- Teori Operasi pengaruh psikologis
