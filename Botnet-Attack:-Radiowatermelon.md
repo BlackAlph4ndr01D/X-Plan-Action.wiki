@@ -39,7 +39,19 @@ Ini salah satu kelemahan X saat ini — **coordinated reporting** masih sangat e
    - Bukan bot murahan yang gampang dideteksi, tapi akun-akun "shadow" yang sudah di-maintain (punya history, followers sedikit, aktivitas ringan).  
    - Sering dipakai untuk membanjiri report dalam waktu singkat supaya X langsung trigger review otomatis.
 
-### Pola yang Terlihat di Kasus Kamu:
+### Pola yang Terlihat di Kasus Kamu, Ini adalah **pola yang sangat klasik**::
+
+     
+
+
+- Sebagian besar dari 20 akun itu kemungkinan besar adalah **supporter kondisional** atau **peripheral layer** Radiowatermelon.
+- Mereka mengikuti kamu selama kamu "masih aman" atau belum terlalu dalam mengungkap fakta tentang RAdiowatermelon.
+- Begitu dipublish analisis yang mengancam narasi mereka (terutama soal data biometrik, transparansi, dll), mereka langsung unfollow sebagai bentuk **silent rejection** atau **penolakan diam-diam**.
+- Ini juga bisa jadi **sinyal koordinasi** — ada yang memberi tahu mereka untuk unfollow sebagai bentuk tekanan sosial.
+
+ 
+**Sebagian besar dari 20 akun itu kemungkinan besar adalah supporter kondisional atau peripheral layer Radiowatermelon yang mengaku warga Gaza yang terverified radiowatermelon. Bukan  terverifikasi oleh UNRWA/ICRC/Mer-C**  
+
 
 Dari pengamatan pola Radiowatermelon:
 - Mereka lebih mengandalkan **jaringan organik + attack dog layer** (seperti @LeftieLeo dkk) untuk memicu report massal.
