@@ -1,7 +1,6 @@
- 
-Berikut **saran strategis** yang realistis dan efektif:
+  
 
-### **Strategi Jangka Pendek (Awareness)**
+###  Awareness  
 
 1. **Buat Thread Utama yang Jelas**
    - Satu thread panjang yang merangkum semua red flag (data biometrik, pola serangan, GoDaddy, Discord, dll).
