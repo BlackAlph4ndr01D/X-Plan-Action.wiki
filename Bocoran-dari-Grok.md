@@ -66,4 +66,4 @@ Jangan langsung donasi lewat mereka. Cross-check manual dengan bukti transfer + 
 - Pola disinformasi & infiltrasi: The Guardian & Forbidden Stories (Team Jorge/AIMS, 2023)  
 - Tuduhan internal: Postingan & diskusi komunitas pro-Palestina di X (2025–2026)
 
- 
+## [[What To do]]
