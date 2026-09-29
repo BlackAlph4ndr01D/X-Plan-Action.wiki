@@ -7,7 +7,7 @@
 
 **Status:** FINAL ARCHIVE PAGE  
 **Kategori:** Aid Infrastructure · Verification Regime · Network Effects  
-**Prinsip:** Fakta publik dulu. Pola operasional kedua. Klaim intel tanpa bukti tidak dipakai.
+**Prinsip:** Fakta publik dulu. Pola operasional kedua.  
 
 ---
 
@@ -66,7 +66,7 @@ RW **memegang gerbang legitimasi**, bukan gerbang uang secara formal. Itu yang m
 - Discord dan hosting di yurisdiksi yang patuh hukum Barat (termasuk potensi akses legal pihak ketiga) **bukan** lingkungan netral untuk populasi yang sedang jadi objek surveillance negara.
 - RW memperingatkan WhatsApp karena risiko surveillance — lalu memindahkan verifikasi ke Discord. Itu bukan hilangnya risiko; itu **perpindahan saluran**.
 
-Tidak perlu mengklaim “RW = intel” untuk menyatakan fakta ini: **model verifikasi mereka menghasilkan data sensitif dalam skala yang tidak proporsional dengan transparansi yang mereka berikan.**
+Bahwa RW dalam fakta ini: **model verifikasi mereka menghasilkan data sensitif dalam skala yang tidak proporsional dengan transparansi yang mereka berikan.**
 
 ### E. Terhadap gerakan jangka panjang
 - Normalisasi “bantuan dengan syarat performa wajah”.
@@ -129,4 +129,4 @@ Halaman ini selesai. Rantai audit RadioWatermelon di repo ini ditutup.
 
 ---
 
-*Sumber primer yang dipakai: radiowatermelon.com (Why Verify, aplikasi, listing kampanye); pernyataan publik akun @RadioWatermelon dan anggota tim di X; pola posting amplifier (#VerifiedByRadioWatermelon); pengumuman RW sendiri soal keluhan campaign manager. Klaim di luar itu dilabel pola/analisis, bukan putusan pidana.*
+*Sumber primer yang dipakai: radiowatermelon.com (Why Verify, aplikasi, listing kampanye); pernyataan publik akun @RadioWatermelon dan anggota tim di X; pola posting amplifier (#VerifiedByRadioWatermelon); pengumuman RW sendiri soal keluhan campaign manager. Klaim di luar itu dilabel pola/analisis, dibutuhkan investigasi lebih mendalam.*
