@@ -5,12 +5,9 @@ An event organized by @tech4palestine titled **"Tech for Palestine Roundtable: T
 
 This invitation is a registration confirmation for the virtual panel discussion/roundtable titled **"Tech for Palestine Roundtable: Tech in the Humanitarian Aid Sector ‒ Building Alternatives and Fighting Complicity,"** hosted by the **Tech for Palestine** network.
 
-> > **Connection to my research:** This event strongly aligns with my stance against corporate tech complicity, as it highlights how digital infrastructure and "aid systems" are frequently hijacked by surveillance interests or fail to protect oppressed communities.
-> 
-> 
-
-This invitation is a registration confirmation for the virtual panel discussion/roundtable titled **"Tech for Palestine Roundtable: Tech in the Humanitarian Aid Sector ‒ Building Alternatives and Fighting Complicity,"** hosted by the **Tech for Palestine** network.
-
+>  **Connection to my research:** This event strongly aligns with my stance against corporate tech complicity, as it highlights how digital infrastructure and "aid systems" are frequently hijacked by surveillance interests or fail to protect oppressed communities.
+  
+ 
 Broadly speaking, this event addresses **the dark side and dilemmas of technology deployment within the humanitarian aid sector**, alongside how activists, journalists, engineers, and grassroots organizers are striving to build safe, sovereign alternatives.
 
 Below is a detailed breakdown of the key focus areas:
