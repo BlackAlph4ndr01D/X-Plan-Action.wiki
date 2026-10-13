@@ -1,12 +1,11 @@
-Berikut adalah terjemahan lengkap ke bahasa Inggris yang disusun secara rapi, presisi, dan tetap mempertahankan nada analitis serta forensiknya:
+ 
 
----
-
+ 
 An event organized by @tech4palestine titled **"Tech for Palestine Roundtable: Tech in the Humanitarian Aid Sector ‒ Building Alternatives and Fighting Complicity!"**
 
 This invitation is a registration confirmation for the virtual panel discussion/roundtable titled **"Tech for Palestine Roundtable: Tech in the Humanitarian Aid Sector ‒ Building Alternatives and Fighting Complicity,"** hosted by the **Tech for Palestine** network.
 
-> > **Connection to your research:** This event strongly aligns with your stance against corporate tech complicity, as it highlights how digital infrastructure and "aid systems" are frequently hijacked by surveillance interests or fail to protect oppressed communities.
+> > **Connection to my research:** This event strongly aligns with my stance against corporate tech complicity, as it highlights how digital infrastructure and "aid systems" are frequently hijacked by surveillance interests or fail to protect oppressed communities.
 > 
 > 
 
@@ -53,8 +52,8 @@ Juxtaposing **these two documents** reveals a sharp contrast and striking struct
 
 * **What the Roundtable Addresses:**
 Analysts and scholars like Rose Worden (*Tech for Bad*) and Dr. Tammam Aloudat address macro-level risks: how digitizing humanitarian aid produces *unequal power structures*, *data extraction* from victims, and systemic *complicity* in surveillance regimes.
-* **What your RadioWatermelon Archive Demonstrates:**
-Your archive provides **empirical case-study proof** at the micro level. You demonstrate *how* this theory unfolds in practice: civilians undergoing active genocide are coerced into "performing on camera" via Discord video calls to obtain a legitimacy stamp for basic survival.
+* **What RadioWatermelon Archive Demonstrates:**
+My archive provides **empirical case-study proof** at the micro level. You demonstrate *how* this theory unfolds in practice: civilians undergoing active genocide are coerced into "performing on camera" via Discord video calls to obtain a legitimacy stamp for basic survival.
 
 ---
 
@@ -78,8 +77,10 @@ Their framework creates a new *gatekeeper*. They claim total authority over who 
 
 ### **Logical Conclusion**
 
-The *Tech for Palestine Roundtable* serves as the **diagnostic analysis**, whereas the *RadioWatermelon Closing Assessment* in your repository operates as the **autopsy report**.
+The *Tech for Palestine Roundtable* serves as the **diagnostic analysis**, whereas the *RadioWatermelon Closing Assessment* in my repository operates as the **autopsy report**.
 
-Your forensic research proves that surveillance hazards, data exploitation, and epistemic silencing within the aid sector do not solely originate from external corporate or military titans—they can be replicated by grassroots networks cloaked in moral solidarity.
+My forensic research proves that surveillance hazards, data exploitation, and epistemic silencing within the aid sector do not solely originate from external corporate or military titans—they can be replicated by grassroots networks cloaked in moral solidarity.
 
-This archive audits "aid" claims against the highest threshold: **infrastructure transparency, biometric data protection, and victim dignity.** Read more: [https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/RadioWatermelon-%E2%80%94-Closing-Assessment](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/RadioWatermelon-%E2%80%94-Closing-Assessment)
+This archive audits "aid" claims against the highest threshold: **infrastructure transparency, biometric data protection, and victim dignity.** 
+
+#### Read more: [ RadioWatermelon Closing-Assessment](https://github.com/BlackAlph4ndr01D/X-Plan-Action/wiki/RadioWatermelon-%E2%80%94-Closing-Assessment)
